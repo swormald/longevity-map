@@ -20,7 +20,7 @@ The spacing and reading-width rules draw on published grid and typography guidan
 | Amber | `#C87620` | Landing-page focus ring |
 | Dark brown | `#453724` | Masthead text and translucent shadows |
 
-Keep the backdrop off-white. Start the translucent green (`#597659`) halo at the globe’s rim and fade it to transparent over `4.5rem`. Size the halo with the globe as it zooms. Keep the masthead above both regions and let its brown shadow fall downward. Cast the details panel’s brown shadow leftward onto the map on desktop and upward across the seam on mobile.
+Keep the backdrop off-white. Define the globe’s edge with its halo. Start the translucent green (`#597659`) halo at the globe’s rim and fade it to transparent over `4.5rem`. Size the halo with the globe as it zooms. Keep the masthead above both regions and let its brown shadow fall downward. Cast the details panel’s brown shadow leftward onto the map on desktop and upward across the seam on mobile.
 
 ## Palette ramps
 
@@ -36,7 +36,7 @@ Each row runs from lightest to darkest.
 
 ## Map states and motion
 
-- Fill land with dark green (`#3D523D`). Use `#597659` for the globe outline and translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
+- Fill land with dark green (`#3D523D`). Use translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
 - Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name. Show an off-white ring on hover.
 - Set headings and specifications in `#212E21` on sage and map instructions in `#65635B` on off-white. Keep links underlined. Show keyboard focus with a dark amber outline and an off-white gap so it reads on both surfaces.
 - Rotate slowly by default when reduced motion is off. Use the sage play/pause button at the upper right of the map. Selecting a site or enabling reduced motion pauses rotation. The site picker moves the globe in 650 ms, or instantly when reduced motion is preferred. [W3C Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)

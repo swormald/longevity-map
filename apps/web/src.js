@@ -14,7 +14,6 @@ const markers = new Map();
 
 const container = document.querySelector('#globe');
 const stage = container.parentElement;
-const outline = document.querySelector('#globe-outline');
 const rotationToggle = document.querySelector('#rotation-toggle');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const status = document.querySelector('#map-status');
@@ -78,7 +77,7 @@ function createSiteMarker(site) {
   return marker;
 }
 
-function updateGlobeOutline() {
+function updateGlobeDiameter() {
   if (!globe) return;
   const camera = globe.camera();
   const radius = globe.getGlobeRadius();
@@ -87,7 +86,6 @@ function updateGlobeOutline() {
   const distanceToRim = Math.sqrt(camera.position.lengthSq() - radius ** 2);
   const diameter = globe.height() * radius / (distanceToRim * Math.tan(camera.getEffectiveFOV() * Math.PI / 360));
   stage.style.setProperty('--globe-diameter', `${diameter.toFixed(2)}px`);
-  outline.hidden = false;
 }
 
 function showStatus(message) {
@@ -155,7 +153,7 @@ async function initializeGlobe() {
         showingRegions = shouldShowRegions;
         globe.pathsData(showingRegions ? countryPaths.concat(regionPaths) : countryPaths);
       }
-      updateGlobeOutline();
+      updateGlobeDiameter();
     });
 
   const ocean = globe.globeMaterial();
@@ -180,7 +178,7 @@ async function initializeGlobe() {
     camera.fov = Math.atan(Math.tan(defaultHalfFov) * Math.max(1, height / width)) * 360 / Math.PI;
     camera.updateProjectionMatrix();
     globe.width(width).height(height);
-    requestAnimationFrame(updateGlobeOutline);
+    requestAnimationFrame(updateGlobeDiameter);
   };
   globe.pointOfView({ lat: 27, lng: -77, altitude: 1.75 });
   new ResizeObserver(resize).observe(container);
@@ -201,7 +199,7 @@ async function initializeGlobe() {
 
 initializeGlobe().catch(error => {
   globe = undefined;
-  outline.hidden = true;
+  stage.style.removeProperty('--globe-diameter');
   rotationToggle.hidden = true;
   console.error(error);
   showStatus('The globe could not load. You can still explore sites in the details panel.');
