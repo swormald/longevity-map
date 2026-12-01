@@ -1,29 +1,552 @@
 [
   {
-    "id": "boston",
-    "name": "Boston Research Site",
-    "location": "Boston, United States",
-    "lat": 42.3601,
-    "lng": -71.0589,
-    "focus": "Biomarkers of aging",
-    "type": "Laboratory"
+    "id": "san-miguel",
+    "name": "NC State San Miguel Lab",
+    "location": "Raleigh, NC",
+    "lat": 35.77515,
+    "lng": -78.67478,
+    "type": "Research lab",
+    "focus": "Cellular mechanisms of aging and lifespan.",
+    "website": "https://sanmiguel.wordpress.ncsu.edu/research/"
   },
   {
-    "id": "london",
-    "name": "London Research Site",
-    "location": "London, United Kingdom",
-    "lat": 51.5072,
-    "lng": -0.1276,
-    "focus": "Longitudinal cohort studies",
-    "type": "Population research"
+    "id": "companion",
+    "name": "NC State Center for Healthy Aging in Companion Animals",
+    "location": "Raleigh, NC",
+    "lat": 35.80014,
+    "lng": -78.7036,
+    "type": "Research center",
+    "focus": "Comparative healthspan and longitudinal canine aging.",
+    "website": "https://cvm.ncsu.edu/research/centers-and-facilities/center-for-healthy-aging-in-companion-animals/"
   },
   {
-    "id": "singapore",
-    "name": "Singapore Research Site",
-    "location": "Singapore",
-    "lat": 1.3521,
-    "lng": 103.8198,
-    "focus": "Healthy aging interventions",
-    "type": "Clinical research"
+    "id": "lu",
+    "name": "NC State Chang Lu Lab",
+    "location": "Raleigh, NC",
+    "lat": 35.76869,
+    "lng": -78.67732,
+    "type": "Research lab",
+    "focus": "Single-cell and spatial biotechnology applied to aging.",
+    "website": "https://changlulab.com/"
+  },
+  {
+    "id": "ace",
+    "name": "NC State Adult Cognition and Emotion Lab",
+    "location": "Raleigh, NC",
+    "lat": 35.7845,
+    "lng": -78.666,
+    "type": "Research lab",
+    "focus": "Cognitive and emotional change in older adulthood.",
+    "website": "https://acelab.wordpress.ncsu.edu/research/"
+  },
+  {
+    "id": "wellbeing",
+    "name": "NC State Daily Well-Being in Adulthood Lab",
+    "location": "Raleigh, NC",
+    "lat": 35.7845,
+    "lng": -78.666,
+    "type": "Research lab",
+    "focus": "Stress, cognition, and wellbeing across adulthood.",
+    "website": "https://sites.google.com/a/ncsu.edu/wellbeinglab/"
+  },
+  {
+    "id": "vidaya",
+    "name": "Vidaya",
+    "location": "Raleigh, NC",
+    "lat": 35.7796,
+    "lng": -78.6382,
+    "type": "Health technology company",
+    "focus": "Healthspan software using wearable and biomarker data.",
+    "website": "https://vidaya.ai/"
+  },
+  {
+    "id": "oak",
+    "name": "Oak Health Institute",
+    "location": "Raleigh, NC",
+    "lat": 35.7782,
+    "lng": -78.6394,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity care.",
+    "website": "https://www.oakhealthinstitute.com/"
+  },
+  {
+    "id": "raleigh-well",
+    "name": "Raleigh Well",
+    "location": "Raleigh, NC",
+    "lat": 35.9036,
+    "lng": -78.7579,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity care.",
+    "website": "https://www.theraleighwell.com/"
+  },
+  {
+    "id": "d5",
+    "name": "D5 Health",
+    "location": "Raleigh, NC",
+    "lat": 35.7829,
+    "lng": -78.6478,
+    "type": "Longevity practice",
+    "focus": "Personalized preventive and longevity care.",
+    "website": "https://d5health.com/about/"
+  },
+  {
+    "id": "essential-raleigh",
+    "name": "Essential Health Raleigh",
+    "location": "Raleigh, NC",
+    "lat": 35.8984,
+    "lng": -78.6079,
+    "type": "Longevity practice",
+    "focus": "Personalized health and healthy-aging care.",
+    "website": "https://essentialhealth.health/location-raleigh-nc/"
+  },
+  {
+    "id": "vibrant",
+    "name": "VH Longevity & Optimal Aging Clinic",
+    "location": "Raleigh, NC",
+    "lat": 35.8941,
+    "lng": -78.6805,
+    "type": "Longevity practice",
+    "focus": "Longevity and healthy-aging care.",
+    "website": "https://www.vibranthcs.com/vh-raleigh"
+  },
+  {
+    "id": "longevitymed",
+    "name": "LongevityMed",
+    "location": "Raleigh, NC",
+    "lat": 35.8613,
+    "lng": -78.6374,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity medicine.",
+    "website": "https://www.longevitymed.com/resources/about-us.html"
+  },
+  {
+    "id": "longevity-doctor",
+    "name": "The Longevity Doctor",
+    "location": "Raleigh, NC",
+    "lat": 35.9438,
+    "lng": -78.5605,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity care.",
+    "website": "https://www.thelongevitydoctor.com/"
+  },
+  {
+    "id": "essential-cary",
+    "name": "Essential Health Cary",
+    "location": "Cary, NC",
+    "lat": 35.7943,
+    "lng": -78.8184,
+    "type": "Longevity practice",
+    "focus": "Personalized health and healthy-aging care.",
+    "website": "https://essentialhealth.health/cary-nc-location-page/"
+  },
+  {
+    "id": "elysian",
+    "name": "Elysian Longevity",
+    "location": "Cary, NC",
+    "lat": 35.7345,
+    "lng": -78.7795,
+    "type": "Longevity practice",
+    "focus": "Longevity and preventive care.",
+    "website": "https://www.elysianlongevity.com/"
+  },
+  {
+    "id": "jellatech",
+    "name": "Jellatech",
+    "location": "Morrisville, NC",
+    "lat": 35.8367,
+    "lng": -78.8348,
+    "type": "Biotechnology company",
+    "focus": "Cell-derived collagen and proteins for regenerative and longevity applications.",
+    "website": "https://jellatech.com/company"
+  },
+  {
+    "id": "sapere",
+    "name": "Sapere Bio",
+    "location": "Durham, NC",
+    "lat": 35.896,
+    "lng": -78.8687,
+    "type": "Biotechnology company",
+    "focus": "Biomarkers of biological aging, cellular senescence, and immune resilience.",
+    "website": "https://www.saperex.com/saperex-longevity"
+  },
+  {
+    "id": "thrive",
+    "name": "Thrive",
+    "location": "Durham, NC",
+    "lat": 35.8958,
+    "lng": -78.8723,
+    "type": "Health technology company",
+    "focus": "Preventive telehealth with a dedicated healthspan program.",
+    "website": "https://thrivebetter.com/about"
+  },
+  {
+    "id": "epicypher",
+    "name": "EpiCypher",
+    "location": "Durham, NC",
+    "lat": 35.9023,
+    "lng": -78.8583,
+    "type": "Biotechnology company",
+    "focus": "Epigenetics tools and a funded aging biomarker research project.",
+    "website": "https://www.epicypher.com/"
+  },
+  {
+    "id": "niehs",
+    "name": "NIEHS Metabolism, Genes, and Environment Group",
+    "location": "Durham, NC",
+    "lat": 35.9049,
+    "lng": -78.8701,
+    "type": "Federal research group",
+    "focus": "Metabolism, environmental exposures, and aging.",
+    "website": "https://www.niehs.nih.gov/research/atniehs/labs/mcbl/metabolism"
+  },
+  {
+    "id": "duke-aging",
+    "name": "Duke Center for the Study of Aging and Human Development",
+    "location": "Durham, NC",
+    "lat": 36.0055,
+    "lng": -78.936,
+    "type": "Research center",
+    "focus": "Healthy aging, resilience, biomarkers, and functional decline.",
+    "website": "https://agingcenter.duke.edu/"
+  },
+  {
+    "id": "duke-cpha",
+    "name": "Duke Center for Population Health and Aging",
+    "location": "Durham, NC",
+    "lat": 36.00658,
+    "lng": -78.92261,
+    "type": "Research center",
+    "focus": "Population aging, biodemography, and life-course disparities.",
+    "website": "https://www.cpha.duke.edu/"
+  },
+  {
+    "id": "duke-baru",
+    "name": "Duke Biodemography of Aging Research Unit",
+    "location": "Durham, NC",
+    "lat": 36.00658,
+    "lng": -78.92261,
+    "type": "Research group",
+    "focus": "Genetic and demographic determinants of healthspan and lifespan.",
+    "website": "https://sites.duke.edu/dukebaru/"
+  },
+  {
+    "id": "duke-han",
+    "name": "Duke Han Lab",
+    "location": "Durham, NC",
+    "lat": 36.00552,
+    "lng": -78.9404,
+    "type": "Research lab",
+    "focus": "Gut microbiota and host aging.",
+    "website": "https://thehanlab.com/"
+  },
+  {
+    "id": "duke-white",
+    "name": "Duke White Lab",
+    "location": "Durham, NC",
+    "lat": 36.00118,
+    "lng": -78.90702,
+    "type": "Research lab",
+    "focus": "Muscle stem-cell aging and tissue resilience.",
+    "website": "https://dmpi.duke.edu/james-white-phd"
+  },
+  {
+    "id": "duke-oh",
+    "name": "Duke Oh Lab",
+    "location": "Durham, NC",
+    "lat": 36.004,
+    "lng": -78.945,
+    "type": "Research lab",
+    "focus": "Host microbiomes in aging and health.",
+    "website": "https://oh-laboratory.com/"
+  },
+  {
+    "id": "duke-moffitt",
+    "name": "Duke Moffitt & Caspi Lab",
+    "location": "Durham, NC",
+    "lat": 36.00658,
+    "lng": -78.92256,
+    "type": "Research lab",
+    "focus": "Longitudinal cohorts and the pace of biological aging.",
+    "website": "https://moffittcaspi.trinity.duke.edu/"
+  },
+  {
+    "id": "duke-hariri",
+    "name": "Duke Laboratory of NeuroGenetics",
+    "location": "Durham, NC",
+    "lat": 36.0009,
+    "lng": -78.939,
+    "type": "Research lab",
+    "focus": "Imaging biomarkers of accelerated brain aging.",
+    "website": "https://www.haririlab.com/"
+  },
+  {
+    "id": "duke-mcab",
+    "name": "Duke Motivated Cognition & Aging Brain Lab",
+    "location": "Durham, NC",
+    "lat": 36.001,
+    "lng": -78.939,
+    "type": "Research lab",
+    "focus": "Aging, memory, motivation, and decision-making.",
+    "website": "https://www.mcablab.science/"
+  },
+  {
+    "id": "durham-va",
+    "name": "Durham VA Geriatric Research, Education and Clinical Center",
+    "location": "Durham, NC",
+    "lat": 36.00893,
+    "lng": -78.93735,
+    "type": "Federal research center",
+    "focus": "Function, health, and care in older veterans.",
+    "website": "https://www.va.gov/durham-health-care/research/"
+  },
+  {
+    "id": "unc-aging",
+    "name": "UNC Center for Aging and Health",
+    "location": "Chapel Hill, NC",
+    "lat": 35.90308,
+    "lng": -79.05031,
+    "type": "Research center",
+    "focus": "Geriatrics and healthy-aging clinical research.",
+    "website": "https://www.med.unc.edu/aging/"
+  },
+  {
+    "id": "ccpah",
+    "name": "Carolina Center for Population Aging and Health",
+    "location": "Chapel Hill, NC",
+    "lat": 35.91237,
+    "lng": -79.0577,
+    "type": "Research center",
+    "focus": "Demography and economics of aging.",
+    "website": "https://ccpah.cpc.unc.edu/"
+  },
+  {
+    "id": "dayan",
+    "name": "UNC Dayan Neuroinformatics Lab",
+    "location": "Chapel Hill, NC",
+    "lat": 35.9022,
+    "lng": -79.0528,
+    "type": "Research lab",
+    "focus": "Healthy brain aging and age-associated neurological dysfunction.",
+    "website": "https://dayanlab.web.unc.edu/"
+  },
+  {
+    "id": "diekman",
+    "name": "UNC Diekman Lab",
+    "location": "Chapel Hill, NC",
+    "lat": 35.9043,
+    "lng": -79.0512,
+    "type": "Research lab",
+    "focus": "Cellular senescence, cartilage aging, and regenerative capacity.",
+    "website": "https://unclineberger.org/directory/brain-diekman/"
+  },
+  {
+    "id": "adrc",
+    "name": "Duke & UNC Alzheimer’s Disease Research Center Memory & Aging Program",
+    "location": "Chapel Hill, NC",
+    "lat": 35.901,
+    "lng": -79.052,
+    "type": "Research program",
+    "focus": "Normal brain aging and disease-associated cognitive decline.",
+    "website": "https://dukeuncadrc.org/core/clinical-core"
+  },
+  {
+    "id": "carolina-longevity",
+    "name": "Carolina Longevity",
+    "location": "Chapel Hill, NC",
+    "lat": 35.8544,
+    "lng": -79.0254,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity-focused care.",
+    "website": "https://www.carolinalongevity.com/"
+  },
+  {
+    "id": "sticht",
+    "name": "Wake Forest Sticht Center for Healthy Aging and Alzheimer’s Prevention",
+    "location": "Winston-Salem, NC",
+    "lat": 36.09022,
+    "lng": -80.27141,
+    "type": "Research center",
+    "focus": "Healthy aging, cognitive health, and maintaining independence.",
+    "website": "https://school.wakehealth.edu/research/institutes-and-centers/sticht-center"
+  },
+  {
+    "id": "wake-tsc",
+    "name": "Wake Forest Translational Science Center",
+    "location": "Winston-Salem, NC",
+    "lat": 36.13554,
+    "lng": -80.27763,
+    "type": "Research center",
+    "focus": "Functional health and independence in aging.",
+    "website": "https://tsc.wfu.edu/"
+  },
+  {
+    "id": "wake-ahn",
+    "name": "Wake Forest Ahn Lab",
+    "location": "Winston-Salem, NC",
+    "lat": 36.09022,
+    "lng": -80.27141,
+    "type": "Research lab",
+    "focus": "Age-related muscle weakness and mobility loss.",
+    "website": "https://school.wakehealth.edu/research/labs/ahn-lab"
+  },
+  {
+    "id": "wake-jadiya",
+    "name": "Wake Forest Jadiya Lab",
+    "location": "Winston-Salem, NC",
+    "lat": 36.09022,
+    "lng": -80.27141,
+    "type": "Research lab",
+    "focus": "Mitochondrial biology in aging and neurodegeneration.",
+    "website": "https://school.wakehealth.edu/research/labs/jadiya-lab"
+  },
+  {
+    "id": "wake-kavanagh",
+    "name": "Wake Forest Kavanagh Lab",
+    "location": "Winston-Salem, NC",
+    "lat": 36.09022,
+    "lng": -80.27141,
+    "type": "Research lab",
+    "focus": "Nutrition, metabolism, and successful aging.",
+    "website": "https://school.wakehealth.edu/research/labs/kylie-kavanagh-lab"
+  },
+  {
+    "id": "charlotte-aging",
+    "name": "UNC Charlotte Aging Research Focus Group",
+    "location": "Charlotte, NC",
+    "lat": 35.3079,
+    "lng": -80.7352,
+    "type": "Research group",
+    "focus": "Molecular and cellular mechanisms of aging.",
+    "website": "https://biology.charlotte.edu/research/aging_research/"
+  },
+  {
+    "id": "van-oosten",
+    "name": "UNC Charlotte van Oosten-Hawle Lab",
+    "location": "Charlotte, NC",
+    "lat": 35.3079,
+    "lng": -80.7352,
+    "type": "Research lab",
+    "focus": "Protein homeostasis and aging.",
+    "website": "https://www.vanoostenhawlelab.com/"
+  },
+  {
+    "id": "levens",
+    "name": "UNC Charlotte Levens Lab",
+    "location": "Charlotte, NC",
+    "lat": 35.3079,
+    "lng": -80.7352,
+    "type": "Research lab",
+    "focus": "Behavioral interventions and healthy brain aging.",
+    "website": "https://levenslab.charlotte.edu/current-research/"
+  },
+  {
+    "id": "healthy-aging-labs",
+    "name": "Healthy Aging Labs",
+    "location": "Charlotte, NC",
+    "lat": 35.16743,
+    "lng": -80.85023,
+    "type": "Nutrition and education company",
+    "focus": "Healthy-aging education and nutritional products.",
+    "website": "https://healthyaginglabs.com/about/"
+  },
+  {
+    "id": "aeternitas",
+    "name": "Aeternitas Health",
+    "location": "Charlotte, NC",
+    "lat": 35.19032,
+    "lng": -80.80675,
+    "type": "Longevity practice",
+    "focus": "Clinical longevity and precision medicine.",
+    "website": "https://aeternitas.health/about-us/"
+  },
+  {
+    "id": "coaach",
+    "name": "NC A&T Center for Outreach in Alzheimer’s, Aging, and Community Health",
+    "location": "Greensboro, NC",
+    "lat": 36.10033,
+    "lng": -79.77527,
+    "type": "Research center",
+    "focus": "Cognitive aging and community healthy-aging interventions.",
+    "website": "https://www.ncat.edu/coaach/research.php"
+  },
+  {
+    "id": "uncg-growth",
+    "name": "UNC Greensboro GROWTH",
+    "location": "Greensboro, NC",
+    "lat": 36.06542,
+    "lng": -79.81275,
+    "type": "Research network",
+    "focus": "Interdisciplinary gerontology research and outreach.",
+    "website": "https://research.uncg.edu/growth/"
+  },
+  {
+    "id": "ecu-graber",
+    "name": "ECU Graber NeuroMuscular Physiology Lab",
+    "location": "Greenville, NC",
+    "lat": 35.6096,
+    "lng": -77.4032,
+    "type": "Research lab",
+    "focus": "Aging-related muscle loss, frailty, and exercise.",
+    "website": "https://chhs.ecu.edu/graberlab/"
+  },
+  {
+    "id": "uncw-act",
+    "name": "UNC Wilmington Aging and Cognitive Training Lab",
+    "location": "Wilmington, NC",
+    "lat": 34.224,
+    "lng": -77.871,
+    "type": "Research lab",
+    "focus": "Cognitive aging, memory, attention, and training.",
+    "website": "https://people.uncw.edu/danielsk/research.html"
+  },
+  {
+    "id": "app-locomotor",
+    "name": "App State Locomotor Learning Laboratory",
+    "location": "Boone, NC",
+    "lat": 36.20045,
+    "lng": -81.6519,
+    "type": "Research lab",
+    "focus": "Gait, mobility, and independent living in aging.",
+    "website": "https://phes.appstate.edu/laboratories"
+  },
+  {
+    "id": "app-powerful",
+    "name": "App State Neuromuscular & Biomechanics Laboratory",
+    "location": "Boone, NC",
+    "lat": 36.20045,
+    "lng": -81.6519,
+    "type": "Research lab",
+    "focus": "A longitudinal study of grip strength and longevity.",
+    "website": "https://healthsciences.appstate.edu/news/research-gets-powerful-grip-longer-life"
+  },
+  {
+    "id": "healthy-aging-nc",
+    "name": "Healthy Aging NC",
+    "location": "Asheville, NC",
+    "lat": 35.6181,
+    "lng": -82.5689,
+    "type": "Research and evaluation program",
+    "focus": "Evaluation and delivery of community healthy-aging programs.",
+    "website": "https://www.unca.edu/ncchw/healthy-aging-nc/"
+  },
+  {
+    "id": "authentic",
+    "name": "Authentic Health",
+    "location": "Asheville, NC",
+    "lat": 35.55523,
+    "lng": -82.53516,
+    "type": "Longevity practice",
+    "focus": "Precision and longevity medicine.",
+    "website": "https://authentichealth.com/authentic-health-precision-medicine/"
+  },
+  {
+    "id": "cenegenics",
+    "name": "Cenegenics North Carolina",
+    "location": "Fayetteville, NC",
+    "lat": 35.0527,
+    "lng": -78.8784,
+    "type": "Longevity practice",
+    "focus": "Preventive and longevity-focused care.",
+    "website": "https://cenegenics.com/northcarolina/"
   }
 ]

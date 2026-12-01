@@ -89,7 +89,7 @@ h1 {
   left: 50%;
   width: var(--globe-diameter);
   aspect-ratio: 1;
-  border: 1px solid #BC9A6C;
+  border: 1px solid #749974;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;

@@ -15,7 +15,7 @@ Longevity Map uses modernist editorial design for an interactive atlas. Oversize
 | Sage green | `#93C193` | Details panel, site dots, play/pause control, and landing-page link background |
 | Warm off-white | `#F6F5F0` | Globe canvas, ocean, masthead, and static landing-page background |
 | Amber | `#C87620` | Landing-page focus ring |
-| Dark brown | `#453724` | Globe land, the main title, and text on light surfaces |
+| Dark brown | `#453724` | The main title and text on light surfaces |
 
 ## Palette ramps
 
@@ -31,7 +31,7 @@ Each row runs from lightest to darkest.
 
 ## Map states and motion
 
-- Fill land with dark brown (`#453724`). Use warm tan (`#BC9A6C`) for the globe outline and translucent country and regional borders. Use the lightest boundary strokes for regional lines at closer zoom.
+- Fill land with dark green (`#3D523D`). Use muted green (`#749974`) for the globe outline and translucent sage for country and regional borders. Use the lightest boundary strokes for regional lines at closer zoom.
 - Fill site dots with sage and use a dark green edge (`#3D523D`) for contrast. Use a larger dot for the selected site.
 - Set headings and plain specification rows in `#212E21` on the sage panel. Use `#65635B` for map instructions and `#6D3E0C` for keyboard focus on the globe page.
 - Rotate the globe slowly by default when reduced motion is off. The small sage play/pause button sits at the upper right of the map. Selecting a site pauses rotation. The site picker rotates the globe toward the selected site in 650 ms and moves instantly when reduced motion is preferred.
