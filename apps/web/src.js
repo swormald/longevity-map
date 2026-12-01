@@ -114,27 +114,33 @@ async function initializeGlobe() {
   let regionPaths = [];
   let showingRegions = false;
 
-  globe = new Globe(container, { animateIn: false })
+  globe = new Globe(container, {
+    animateIn: false,
+    rendererConfig: { logarithmicDepthBuffer: true },
+  })
     .backgroundColor('rgba(0,0,0,0)')
     .showAtmosphere(false)
     .polygonsData(land)
     .polygonCapColor(() => globeColors.land)
     .polygonSideColor(() => globeColors.land)
-    .polygonAltitude(0.002)
+    .polygonAltitude(0.00018)
     .polygonCapCurvatureResolution(1)
     .pathsData(countryPaths)
     .pathPoints('coordinates')
     .pathPointLng(point => point[0])
     .pathPointLat(point => point[1])
-    .pathPointAlt(0.005)
+    .pathPointAlt(0.00025)
+    .pathResolution(0.5)
     .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
     .pathTransitionDuration(0)
     .enablePointerInteraction(false)
     .htmlElementsData(sites)
-    .htmlAltitude(0.0025)
+    .htmlAltitude(0.0003)
     .htmlElement(createSiteMarker)
     .htmlTransitionDuration(0)
     .onZoom(({ altitude }) => {
+      // Globe.gl scales wheel sensitivity down with altitude. Keep close zoom responsive.
+      controls.zoomSpeed = Math.max(0.85, controls.zoomSpeed);
       const shouldShowRegions = altitude < 0.9;
       if (shouldShowRegions !== showingRegions) {
         showingRegions = shouldShowRegions;
@@ -148,10 +154,10 @@ async function initializeGlobe() {
   ocean.specular.setScalar(0);
   ocean.emissive.set(globeColors.ocean);
   const controls = globe.controls();
-  controls.minDistance = globe.getGlobeRadius() * 1.02;
+  controls.minDistance = globe.getGlobeRadius() * 1.0008;
   controls.autoRotateSpeed = 0.55;
   const camera = globe.camera();
-  camera.near = 1;
+  camera.near = 0.025;
   const defaultHalfFov = camera.fov * Math.PI / 360;
   const resize = () => {
     const width = container.clientWidth;
