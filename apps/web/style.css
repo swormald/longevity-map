@@ -7,6 +7,7 @@
   --paper: #F6F5F0;
   --sage: #93C193;
   --panel-ink: #212E21;
+  --marker: #FA9631;
   --rule: #597659;
   color: var(--ink);
   background: var(--paper);
@@ -64,14 +65,14 @@ h1 {
   cursor: pointer;
 }
 
-.site-marker::before {
+.site-marker::before, #site-name::before {
   content: '';
   box-sizing: border-box;
   width: 0.625rem;
   height: 0.625rem;
-  border: 2px solid #3D523D;
+  border: 2px solid #6D3E0C;
   border-radius: 50%;
-  background: var(--sage);
+  background: var(--marker);
 }
 
 .site-marker[aria-pressed='true'] {
@@ -164,6 +165,18 @@ h2 {
   letter-spacing: -0.035em;
   line-height: 1.02;
   overflow-wrap: anywhere;
+}
+
+#site-name {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 0.5rem;
+}
+
+#site-name::before {
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 #site-location { margin: 0.75rem 0 0; }
