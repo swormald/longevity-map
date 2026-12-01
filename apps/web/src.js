@@ -36,7 +36,8 @@ let selectedSite;
 
 function setRotation(rotating) {
   globe.controls().autoRotate = rotating;
-  rotationToggle.textContent = rotating ? 'Stop rotation' : 'Start rotation';
+  rotationToggle.setAttribute('aria-label', rotating ? 'Pause rotation' : 'Play rotation');
+  rotationToggle.toggleAttribute('data-playing', rotating);
 }
 
 function selectSite(site, moveCamera = false) {
