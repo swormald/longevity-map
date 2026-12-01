@@ -4,18 +4,23 @@ Longevity Map uses modernist editorial design for an interactive atlas. Oversize
 
 ## Typography and layout
 
-- Use Archivo Variable for the interface. Set the page title in wide, bold uppercase with tight tracking. Preserve each site name’s capitalization and reserve smaller uppercase text for specification labels and the site picker label.
-- Give the globe roughly three quarters of the desktop layout. Use one flat sage panel for the site name and plain specification rows. Separate groups with thin rules and use open space around the globe.
-- On narrow screens, stack the details beneath the map. Keep the globe within the shorter side of its viewport and keep the site picker accessible by keyboard.
+- Use Archivo Variable throughout. Set the masthead in wide, bold uppercase and preserve site names’ capitalization. Balance multi-line site headings and allow unusually long words and links to wrap.
+- Set body copy at `1rem` with `1.5` line height. Use `0.875rem` for labels, map instructions, and attribution. Reserve uppercase for the masthead and field labels. Cap specification text at `36ch` and map instructions at `65ch`.
+- Use a shared horizontal gutter of `clamp(1rem, 2.4vw, 2rem)` for the masthead, map controls, map footer, and details panel. Use `0.5rem`, `1rem`, `1.5rem`, and `2rem` for recurring gaps and insets. Separate specification groups with thin rules.
+- Give the globe roughly three quarters of the desktop layout. At `720px` and below, stack the sage details panel beneath the map. The site picker remains keyboard accessible in both layouts.
+
+The spacing and reading-width rules draw on published grid and typography guidance. [IBM Carbon 2x Grid](https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/guidelines) · [USWDS Typography](https://designsystem.digital.gov/components/typography/)
 
 ## Core colors
 
 | Core color | Hex | Use |
 | --- | --- | --- |
 | Sage green | `#93C193` | Details panel, play/pause control, and landing-page link background |
-| Warm off-white | `#F6F5F0` | Globe canvas, ocean, masthead, and static landing-page background |
+| Warm off-white | `#F6F5F0` | Map backdrop, ocean, masthead, and static landing-page background |
 | Amber | `#C87620` | Landing-page focus ring |
-| Dark brown | `#453724` | The main title and text on light surfaces |
+| Dark brown | `#453724` | Masthead text and translucent shadows |
+
+Keep the backdrop off-white. Start the translucent green (`#597659`) halo at the globe’s rim and fade it to transparent over `4.5rem`. Size the halo with the globe as it zooms. Keep the masthead above both regions and let its brown shadow fall downward. Cast the details panel’s brown shadow leftward onto the map on desktop and upward across the seam on mobile.
 
 ## Palette ramps
 
@@ -31,7 +36,7 @@ Each row runs from lightest to darkest.
 
 ## Map states and motion
 
-- Fill land with dark green (`#3D523D`). Use muted green (`#749974`) for the globe outline and translucent sage for country and regional borders. Use the lightest boundary strokes for regional lines at closer zoom.
-- Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name in the details panel.
-- Set headings and plain specification rows in `#212E21` on the sage panel. Use `#65635B` for map instructions and `#6D3E0C` for keyboard focus on the globe page.
-- Rotate the globe slowly by default when reduced motion is off. The small sage play/pause button sits at the upper right of the map. Selecting a site pauses rotation. The site picker rotates the globe toward the selected site in 650 ms and moves instantly when reduced motion is preferred.
+- Fill land with dark green (`#3D523D`). Use `#597659` for the globe outline and translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
+- Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name. Show an off-white ring on hover.
+- Set headings and specifications in `#212E21` on sage and map instructions in `#65635B` on off-white. Keep links underlined. Show keyboard focus with a dark amber outline and an off-white gap so it reads on both surfaces.
+- Rotate slowly by default when reduced motion is off. Use the sage play/pause button at the upper right of the map. Selecting a site or enabling reduced motion pauses rotation. The site picker moves the globe in 650 ms, or instantly when reduced motion is preferred. [W3C Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)

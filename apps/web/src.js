@@ -13,6 +13,7 @@ const globeColors = {
 const markers = new Map();
 
 const container = document.querySelector('#globe');
+const stage = container.parentElement;
 const outline = document.querySelector('#globe-outline');
 const rotationToggle = document.querySelector('#rotation-toggle');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -85,7 +86,7 @@ function updateGlobeOutline() {
   // The sphere's outline is the cone of rays tangent to its surface.
   const distanceToRim = Math.sqrt(camera.position.lengthSq() - radius ** 2);
   const diameter = globe.height() * radius / (distanceToRim * Math.tan(camera.getEffectiveFOV() * Math.PI / 360));
-  outline.style.setProperty('--globe-diameter', `${diameter.toFixed(2)}px`);
+  stage.style.setProperty('--globe-diameter', `${diameter.toFixed(2)}px`);
   outline.hidden = false;
 }
 
@@ -110,6 +111,9 @@ picker.addEventListener('change', () => {
 rotationToggle.addEventListener('click', () => {
   setRotation(!globe.controls().autoRotate);
 });
+reducedMotion.addEventListener('change', event => {
+  if (event.matches && globe) setRotation(false);
+});
 selectSite(sites[0]);
 
 async function initializeGlobe() {
@@ -128,13 +132,13 @@ async function initializeGlobe() {
     .polygonsData(land)
     .polygonCapColor(() => globeColors.land)
     .polygonSideColor(() => globeColors.land)
-    .polygonAltitude(0.00018)
-    .polygonCapCurvatureResolution(1)
+    .polygonAltitude(0.0003)
+    .polygonCapCurvatureResolution(0.5)
     .pathsData(countryPaths)
     .pathPoints('coordinates')
     .pathPointLng(point => point[0])
     .pathPointLat(point => point[1])
-    .pathPointAlt(0.00025)
+    .pathPointAlt(0.00038)
     .pathResolution(0.5)
     .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
     .pathTransitionDuration(0)
@@ -158,6 +162,10 @@ async function initializeGlobe() {
   ocean.color.setScalar(0);
   ocean.specular.setScalar(0);
   ocean.emissive.set(globeColors.ocean);
+  // Keep the ocean mesh below the triangulated land, including at globe scale.
+  globe.scene().traverse(object => {
+    if (object.material === ocean) object.scale.setScalar(0.9985);
+  });
   const controls = globe.controls();
   controls.minDistance = globe.getGlobeRadius() * 1.0008;
   controls.autoRotateSpeed = 0.55;
