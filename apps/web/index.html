@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore longevity companies and aging research groups in North Carolina.">
+  <meta name="description" content="Explore longevity clinics, companies, and aging research centers around the world.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <title>Longevity Map</title>
 </head>
@@ -22,16 +22,17 @@
         <p id="map-status" role="status" hidden></p>
       </div>
     </section>
-    <aside class="site-panel" aria-label="Research sites">
+    <aside class="site-panel" aria-label="Longevity sites">
       <div class="site-heading">
         <h2 id="site-name" aria-live="polite"></h2>
         <button class="panel-toggle" type="button" aria-controls="site-details" aria-expanded="false" aria-label="Show site details"></button>
-        <select id="site-picker" aria-label="Choose a North Carolina site"></select>
+        <select id="site-picker" aria-label="Choose a longevity site"></select>
       </div>
       <section id="site-details" aria-live="polite">
         <p id="site-location"></p>
         <dl>
-          <div><dt>Research focus</dt><dd id="site-focus"></dd></div>
+          <div id="site-address-row" hidden><dt>Address</dt><dd id="site-address"></dd></div>
+          <div><dt>Focus</dt><dd id="site-focus"></dd></div>
           <div><dt>Site type</dt><dd id="site-type"></dd></div>
           <div><dt>Website</dt><dd><a id="site-website" target="_blank" rel="noopener noreferrer"></a></dd></div>
         </dl>

@@ -543,10 +543,2541 @@
     "id": "cenegenics",
     "name": "Cenegenics North Carolina",
     "location": "Fayetteville, NC",
-    "lat": 35.0527,
-    "lng": -78.8784,
+    "lat": 35.04443,
+    "lng": -78.91809,
     "type": "Longevity practice",
-    "focus": "Preventive and longevity-focused care.",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
     "website": "https://cenegenics.com/northcarolina/"
+  },
+  {
+    "id": "buck-aging",
+    "name": "Buck Institute for Research on Aging",
+    "location": "Novato, CA",
+    "lat": 38.1183,
+    "lng": -122.571,
+    "type": "Research institute",
+    "focus": "Biological mechanisms of aging and interventions to extend healthy lifespan.",
+    "website": "https://www.buckinstitute.org/"
+  },
+  {
+    "id": "ucsf-bakar",
+    "name": "UCSF Bakar Aging Research Institute",
+    "location": "San Francisco, CA",
+    "lat": 37.7676,
+    "lng": -122.393,
+    "type": "Research institute",
+    "focus": "Basic and translational geroscience across the UCSF research community.",
+    "website": "https://geroscience.ucsf.edu/"
+  },
+  {
+    "id": "stanford-longevity",
+    "name": "Stanford Center on Longevity",
+    "location": "Stanford, CA",
+    "lat": 37.4275,
+    "lng": -122.1697,
+    "type": "Research center",
+    "focus": "Interdisciplinary research on longer lives, healthy aging and life-course design.",
+    "website": "https://longevity.stanford.edu/"
+  },
+  {
+    "id": "salk-glenn",
+    "name": "Salk Institute Glenn Center for Research on Aging",
+    "location": "La Jolla, CA",
+    "lat": 32.8873,
+    "lng": -117.2459,
+    "type": "Research center",
+    "focus": "Cellular and molecular mechanisms of aging and age-related disease.",
+    "website": "https://www.salk.edu/science/research-centers/glenn-center-for-research-on-aging/"
+  },
+  {
+    "id": "usc-davis",
+    "name": "USC Leonard Davis School of Gerontology",
+    "location": "Los Angeles, CA",
+    "lat": 34.0205,
+    "lng": -118.2899,
+    "type": "Academic research program",
+    "focus": "Aging biology, nutrition, demography, and the societal dimensions of longer lives.",
+    "website": "https://gero.usc.edu/major-programs-initiatives/institutes-centers/"
+  },
+  {
+    "id": "ucla-longevity",
+    "name": "UCLA Longevity Center",
+    "location": "Los Angeles, CA",
+    "lat": 34.0665,
+    "lng": -118.4459,
+    "type": "Research center",
+    "focus": "Brain health, memory and healthy aging research.",
+    "website": "https://www.uclahealth.org/programs/longevity"
+  },
+  {
+    "id": "washington-halo",
+    "name": "University of Washington Healthy Aging and Longevity Research Institute",
+    "location": "Seattle, WA",
+    "lat": 47.6553,
+    "lng": -122.3035,
+    "type": "Research institute",
+    "focus": "Basic biology of aging, lifespan, and interventions that improve healthspan.",
+    "website": "https://halo.dlmp.uw.edu/basic-biology-of-aging/",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "ut-barshop",
+    "name": "Barshop Institute for Longevity and Aging Studies",
+    "location": "San Antonio, TX",
+    "lat": 29.5067,
+    "lng": -98.5759,
+    "type": "Research institute",
+    "focus": "Mechanisms of aging, integrated physiology, and healthspan interventions.",
+    "website": "https://barshopinstitute.uthscsa.edu/about-us/",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "oklahoma-shock",
+    "name": "Oklahoma Nathan Shock Center on Aging",
+    "location": "Oklahoma City, OK",
+    "lat": 35.4812,
+    "lng": -97.4985,
+    "type": "Research center",
+    "focus": "Geroscience, redox biology, geropathology, and shared aging research resources.",
+    "website": "https://oklahomanathanshockcenteronaging.org/",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "minnesota-miba",
+    "name": "University of Minnesota Masonic Institute on the Biology of Aging and Metabolism",
+    "location": "Minneapolis, MN",
+    "lat": 44.9733,
+    "lng": -93.2318,
+    "type": "Research institute",
+    "focus": "Basic aging biology, metabolism, and translational strategies for healthy aging.",
+    "website": "https://med.umn.edu/aging/about",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "mayo-kogod",
+    "name": "Mayo Clinic Robert and Arlene Kogod Center on Aging",
+    "location": "Rochester, MN",
+    "lat": 44.0224,
+    "lng": -92.4666,
+    "type": "Research center",
+    "focus": "Cellular senescence and translational research on aging, frailty and functional decline.",
+    "website": "https://www.mayo.edu/research/centers-programs/robert-arlene-kogod-center-aging"
+  },
+  {
+    "id": "wisconsin-shock",
+    "name": "Wisconsin Nathan Shock Center",
+    "location": "Madison, WI",
+    "lat": 43.0734,
+    "lng": -89.4176,
+    "type": "Research center",
+    "focus": "Foundational aging biology, variation in aging, and age-associated disease.",
+    "website": "https://nathanshockcenter.wisc.edu/",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "wisconsin-aging",
+    "name": "UW–Madison Institute on Aging",
+    "location": "Madison, WI",
+    "lat": 43.075,
+    "lng": -89.4049,
+    "type": "Research institute",
+    "focus": "Interdisciplinary work on the biology, health, and social dimensions of aging.",
+    "website": "https://aging.wisc.edu/"
+  },
+  {
+    "id": "northwestern-potocsnak",
+    "name": "Northwestern Potocsnak Longevity Institute",
+    "location": "Chicago, IL",
+    "lat": 41.8958,
+    "lng": -87.6205,
+    "type": "Research institute",
+    "focus": "Translational geroscience and studies of human biological aging.",
+    "website": "https://www.feinberg.northwestern.edu/sites/longevity/index.html"
+  },
+  {
+    "id": "uchicago-haarc",
+    "name": "University of Chicago Healthy Aging & Alzheimer’s Research Care Center",
+    "location": "Chicago, IL",
+    "lat": 41.7885,
+    "lng": -87.5987,
+    "type": "Research center",
+    "focus": "Brain aging, cognitive resilience and exceptional memory in older adults.",
+    "website": "https://haarc.center.uchicago.edu/"
+  },
+  {
+    "id": "pitt-aging",
+    "name": "University of Pittsburgh Aging Institute",
+    "location": "Pittsburgh, PA",
+    "lat": 40.4377,
+    "lng": -79.9654,
+    "type": "Research institute",
+    "focus": "Aging biology and interventions for age-related disorders.",
+    "website": "https://calendar.pitt.edu/department/aging_institute",
+    "sources": [
+      "https://dom.pitt.edu/geri/research/"
+    ]
+  },
+  {
+    "id": "pitt-caph",
+    "name": "University of Pittsburgh Center for Aging and Population Health",
+    "location": "Pittsburgh, PA",
+    "lat": 40.4436,
+    "lng": -79.956,
+    "type": "Research center",
+    "focus": "Population-based research on healthy aging, disability and longevity.",
+    "website": "https://www.caph.pitt.edu/"
+  },
+  {
+    "id": "michigan-geriatrics",
+    "name": "University of Michigan Geriatrics Center",
+    "location": "Ann Arbor, MI",
+    "lat": 42.2846,
+    "lng": -83.7341,
+    "type": "Research center",
+    "focus": "Biology of aging, geriatric medicine, and studies of health and function in older adults.",
+    "website": "https://medresearch.umich.edu/labs-departments/centers/geriatrics/research"
+  },
+  {
+    "id": "indiana-aging",
+    "name": "Indiana University Center for Aging Research",
+    "location": "Indianapolis, IN",
+    "lat": 39.7769,
+    "lng": -86.1766,
+    "type": "Research center",
+    "focus": "Clinical and health services research to improve health and care in later life.",
+    "website": "https://medicine.iu.edu/internal-medicine/research/centers/aging"
+  },
+  {
+    "id": "uab-shock",
+    "name": "UAB Nathan Shock Center",
+    "location": "Birmingham, AL",
+    "lat": 33.5021,
+    "lng": -86.8046,
+    "type": "Research center",
+    "focus": "Basic biology of aging and research on comparative energetics and longevity.",
+    "website": "https://www.uab.edu/shockcenter/",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "uab-icar",
+    "name": "UAB Integrative Center for Aging Research",
+    "location": "Birmingham, AL",
+    "lat": 33.5044,
+    "lng": -86.8023,
+    "type": "Research center",
+    "focus": "Biology of aging and translational research on physical and cognitive health in later life.",
+    "website": "https://www.uab.edu/icar/research"
+  },
+  {
+    "id": "jax-aging",
+    "name": "Jackson Laboratory Center for Aging Research",
+    "location": "Bar Harbor, ME",
+    "lat": 44.3622,
+    "lng": -68.2059,
+    "type": "Research center",
+    "focus": "Genetic and molecular determinants of aging and age-related disorders.",
+    "website": "https://www.jax.org/research-and-faculty/research-centers/aging-center",
+    "sources": [
+      "https://nathanshockcenters.org/about-the-centers"
+    ]
+  },
+  {
+    "id": "rochester-shock",
+    "name": "Upstate New York Nathan Shock Center",
+    "location": "Rochester, NY",
+    "lat": 43.1237,
+    "lng": -77.6268,
+    "type": "Research center",
+    "focus": "Comparative biology of aging across species.",
+    "website": "https://shockcenter.urlongevity.org/",
+    "sources": [
+      "https://www.rochester.edu/newscenter/nathan-shock-center-comparative-biology-aging-upstate-ny-660182/"
+    ]
+  },
+  {
+    "id": "einstein-geroscience",
+    "name": "Albert Einstein College of Medicine Institute for Geroscience",
+    "location": "Bronx, NY",
+    "lat": 40.8505,
+    "lng": -73.8441,
+    "type": "Research institute",
+    "focus": "Biology of healthy longevity and interventions targeting aging.",
+    "website": "https://einsteinmed.edu/centers/geroscience"
+  },
+  {
+    "id": "columbia-aging",
+    "name": "Robert N. Butler Columbia Aging Center",
+    "location": "New York, NY",
+    "lat": 40.8402,
+    "lng": -73.9414,
+    "type": "Research center",
+    "focus": "Lifespan, healthspan, population aging, and the societal effects of longer lives.",
+    "website": "https://www.publichealth.columbia.edu/research/centers/robert-n-butler-columbia-aging-center"
+  },
+  {
+    "id": "harvard-glenn",
+    "name": "Harvard Paul F. Glenn Center for Biology of Aging Research",
+    "location": "Boston, MA",
+    "lat": 42.3365,
+    "lng": -71.1045,
+    "type": "Research center",
+    "focus": "Molecular mechanisms regulating aging and lifespan.",
+    "website": "https://agingresearch.hms.harvard.edu/"
+  },
+  {
+    "id": "brown-aging",
+    "name": "Brown University Center on the Biology of Aging",
+    "location": "Providence, RI",
+    "lat": 41.8268,
+    "lng": -71.4025,
+    "type": "Research center",
+    "focus": "Basic aging biology and translational research on age-associated disease.",
+    "website": "https://aging.brown.edu/"
+  },
+  {
+    "id": "yale-yage",
+    "name": "Yale Center for Research on Aging",
+    "location": "New Haven, CT",
+    "lat": 41.303,
+    "lng": -72.9359,
+    "type": "Research center",
+    "focus": "Pathways of biological aging and strategies that may extend healthy lifespan.",
+    "website": "https://medicine.yale.edu/yage/"
+  },
+  {
+    "id": "uconn-aging",
+    "name": "UConn Center on Aging",
+    "location": "Farmington, CT",
+    "lat": 41.7338,
+    "lng": -72.7904,
+    "type": "Research center",
+    "focus": "Geroscience, healthy aging and translating discoveries into interventions for older adults.",
+    "website": "https://health.uconn.edu/aging/"
+  },
+  {
+    "id": "penn-aging",
+    "name": "University of Pennsylvania Institute on Aging",
+    "location": "Philadelphia, PA",
+    "lat": 39.9497,
+    "lng": -75.1932,
+    "type": "Research institute",
+    "focus": "Biology of aging, geroscience and age-related neurodegeneration.",
+    "website": "https://www.med.upenn.edu/aging/geroscience.html"
+  },
+  {
+    "id": "hopkins-coah",
+    "name": "Johns Hopkins Center on Aging and Health",
+    "location": "Baltimore, MD",
+    "lat": 39.2988,
+    "lng": -76.5922,
+    "type": "Research center",
+    "focus": "Epidemiology and clinical studies of aging, disability and resilience.",
+    "website": "https://coah.jhu.edu/about-us/"
+  },
+  {
+    "id": "mpg-ageing",
+    "name": "Max Planck Institute for Biology of Ageing",
+    "location": "Cologne, Germany",
+    "lat": 50.9213,
+    "lng": 6.9295,
+    "type": "Research institute",
+    "focus": "Basic biological mechanisms of aging and longevity.",
+    "website": "https://www.age.mpg.de/about-us"
+  },
+  {
+    "id": "cologne-cecad",
+    "name": "CECAD Cluster of Excellence for Aging Research",
+    "location": "Cologne, Germany",
+    "lat": 50.9266,
+    "lng": 6.9271,
+    "type": "Research center",
+    "focus": "Cellular stress, metabolism and mechanisms of age-associated diseases.",
+    "website": "https://www.cecad.uni-koeln.de/about-cecad/what-is-cecad"
+  },
+  {
+    "id": "jena-fli",
+    "name": "Leibniz Institute on Aging – Fritz Lipmann Institute",
+    "location": "Jena, Germany",
+    "lat": 50.9093,
+    "lng": 11.5686,
+    "type": "Research institute",
+    "focus": "Research on the molecular causes of aging and how these affect health.",
+    "website": "https://www.leibniz-fli.de/"
+  },
+  {
+    "id": "eriba",
+    "name": "European Research Institute for the Biology of Ageing",
+    "location": "Groningen, Netherlands",
+    "lat": 53.2203,
+    "lng": 6.5784,
+    "type": "Research institute",
+    "focus": "Cellular and molecular processes underlying aging.",
+    "website": "https://eriba.umcg.nl/about/"
+  },
+  {
+    "id": "ucl-iha",
+    "name": "UCL Institute of Healthy Ageing",
+    "location": "London, United Kingdom",
+    "lat": 51.5246,
+    "lng": -0.134,
+    "type": "Research institute",
+    "focus": "Biological mechanisms and pathways that affect healthy lifespan.",
+    "website": "https://www.ucl.ac.uk/life-sciences/iha"
+  },
+  {
+    "id": "kcl-ark",
+    "name": "Ageing Research at King’s College London",
+    "location": "London, United Kingdom",
+    "lat": 51.5042,
+    "lng": -0.0876,
+    "type": "Academic research program",
+    "focus": "Interdisciplinary aging research across biology, medicine, society, and policy.",
+    "website": "https://www.kcl.ac.uk/research/ageing-research-at-kings-ark"
+  },
+  {
+    "id": "newcastle-geroscience",
+    "name": "Newcastle University Ageing and Geroscience",
+    "location": "Newcastle upon Tyne, United Kingdom",
+    "lat": 54.9802,
+    "lng": -1.6286,
+    "type": "Academic research program",
+    "focus": "Biological mechanisms of aging and translation into treatments for healthier aging.",
+    "website": "https://www.ncl.ac.uk/medical-sciences/research/research-themes/ageing/"
+  },
+  {
+    "id": "babraham-ageing",
+    "name": "Babraham Institute Healthy Ageing Research",
+    "location": "Babraham, United Kingdom",
+    "lat": 52.1337,
+    "lng": 0.194,
+    "type": "Academic research program",
+    "focus": "Cell signaling, epigenetics and immunology in healthy aging.",
+    "website": "https://www.babraham.ac.uk/our-research/healthy-ageing"
+  },
+  {
+    "id": "oxford-population-ageing",
+    "name": "Oxford Institute of Population Ageing",
+    "location": "Oxford, United Kingdom",
+    "lat": 51.7601,
+    "lng": -1.2614,
+    "type": "Research institute",
+    "focus": "Population aging, demographic change and its social and economic consequences.",
+    "website": "https://www.ageing.ox.ac.uk/about"
+  },
+  {
+    "id": "birmingham-ageing",
+    "name": "University of Birmingham Inflammation and Ageing",
+    "location": "Birmingham, United Kingdom",
+    "lat": 52.4508,
+    "lng": -1.9305,
+    "type": "Academic research program",
+    "focus": "Links between chronic inflammation and aging across fundamental and clinical studies.",
+    "website": "https://research.birmingham.ac.uk/en/organisations/inflammation-and-ageing/"
+  },
+  {
+    "id": "sheffield-healthy-lifespan",
+    "name": "University of Sheffield Healthy Lifespan Institute",
+    "location": "Sheffield, United Kingdom",
+    "lat": 53.3803,
+    "lng": -1.4863,
+    "type": "Research institute",
+    "focus": "Biological and social approaches to improving health across the lifespan.",
+    "website": "https://sheffield.ac.uk/healthy-lifespan"
+  },
+  {
+    "id": "liverpool-ageing-life-course",
+    "name": "University of Liverpool Centre for Ageing and the Life Course",
+    "location": "Liverpool, United Kingdom",
+    "lat": 53.4068,
+    "lng": -2.9664,
+    "type": "Research center",
+    "focus": "Social research on aging, inequality and life-course transitions.",
+    "website": "https://www.liverpool.ac.uk/sociology-social-policy-and-criminology/research/research-clusters/centre-ageing-life-course/about/"
+  },
+  {
+    "id": "edinburgh-cognitive-ageing",
+    "name": "University of Edinburgh Centre for Cognitive Ageing and Cognitive Epidemiology",
+    "location": "Edinburgh, United Kingdom",
+    "lat": 55.9442,
+    "lng": -3.1872,
+    "type": "Research center",
+    "focus": "Cognitive change, brain health and determinants of cognitive aging.",
+    "website": "https://cahss.ed.ac.uk/research-ke/research-structure/research-centres/centre-for-cognitive-ageing-and-cognitive-epidemio"
+  },
+  {
+    "id": "toulouse-healthage",
+    "name": "IHU HealthAge",
+    "location": "Toulouse, France",
+    "lat": 43.5598,
+    "lng": 1.4506,
+    "type": "Research institute",
+    "focus": "Geroscience, functional ability and prevention of age-related decline.",
+    "website": "https://ihuhealthage.fr/fr/ihu-healthage/",
+    "sources": [
+      "https://www.utoulouse.fr/la-recherche/un-institut-hospitalo-universitaire-unique-dedie-au-vieillissement-a-toulouse"
+    ]
+  },
+  {
+    "id": "copenage",
+    "name": "Copenhagen Center for Clinical Age Research",
+    "location": "Copenhagen, Denmark",
+    "lat": 55.7138,
+    "lng": 12.5404,
+    "type": "Research center",
+    "focus": "Clinical aging, muscle function, health and independence in older adults.",
+    "website": "https://copenage.ku.dk/english/about-copenage/"
+  },
+  {
+    "id": "karolinska-arc",
+    "name": "Karolinska Institutet Aging Research Center",
+    "location": "Stockholm, Sweden",
+    "lat": 59.3487,
+    "lng": 18.0299,
+    "type": "Research center",
+    "focus": "Health, cognition and functioning across the aging process.",
+    "website": "https://ki.se/en/nvs/research/centres-networks-and-core-facilities-at-nvs/aging-research-center-arc"
+  },
+  {
+    "id": "gothenburg-agecap",
+    "name": "University of Gothenburg Centre for Ageing and Health",
+    "location": "Gothenburg, Sweden",
+    "lat": 57.6883,
+    "lng": 11.9566,
+    "type": "Research center",
+    "focus": "Interdisciplinary aging research focused on capabilities and wellbeing in later life.",
+    "website": "https://www.gu.se/en/agecap/about-agecap"
+  },
+  {
+    "id": "tampere-gerec",
+    "name": "Gerontology Research Center",
+    "location": "Tampere, Finland",
+    "lat": 61.498,
+    "lng": 23.781,
+    "type": "Research center",
+    "focus": "Physical functioning, active aging, and social dimensions of later life.",
+    "website": "https://www.tuni.fi/en/tau/research/gerontology-research-center-gerec"
+  },
+  {
+    "id": "zurich-hlc",
+    "name": "University of Zurich Healthy Longevity Center",
+    "location": "Zurich, Switzerland",
+    "lat": 47.3953,
+    "lng": 8.5465,
+    "type": "Research center",
+    "focus": "Interdisciplinary research on supporting healthy longevity across adulthood.",
+    "website": "https://www.hlc.uzh.ch/en/overview.html"
+  },
+  {
+    "id": "coimbra-mia",
+    "name": "Multidisciplinary Institute of Ageing",
+    "location": "Coimbra, Portugal",
+    "lat": 40.2075,
+    "lng": -8.4266,
+    "type": "Research institute",
+    "focus": "Interdisciplinary research into the mechanisms and clinical impacts of aging.",
+    "website": "https://www.uc.pt/mia/mia-portugal/"
+  },
+  {
+    "id": "nus-healthy-longevity",
+    "name": "National University Health System Centre for Healthy Longevity",
+    "location": "Singapore",
+    "lat": 1.2947,
+    "lng": 103.7833,
+    "type": "Research center",
+    "focus": "Clinical and translational studies of healthy longevity, aging biomarkers and interventions.",
+    "website": "https://coe.nuhs.edu.sg/centre-for-healthy-longevity/what-we-do"
+  },
+  {
+    "id": "duke-nus-care",
+    "name": "Duke-NUS Centre for Ageing Research & Education",
+    "location": "Singapore",
+    "lat": 1.2799,
+    "lng": 103.8356,
+    "type": "Research center",
+    "focus": "Population aging, social and health outcomes, and care systems.",
+    "website": "https://www.duke-nus.edu.sg/care"
+  },
+  {
+    "id": "tokyo-tmig",
+    "name": "Tokyo Metropolitan Institute for Geriatrics and Gerontology",
+    "location": "Tokyo, Japan",
+    "lat": 35.7497,
+    "lng": 139.7097,
+    "type": "Research institute",
+    "focus": "Basic aging biology, epidemiology and geriatric medicine.",
+    "website": "https://www.tmig.or.jp/research/en/"
+  },
+  {
+    "id": "obu-ncgg",
+    "name": "National Center for Geriatrics and Gerontology",
+    "location": "Ōbu, Japan",
+    "lat": 34.9948,
+    "lng": 136.945,
+    "type": "Research center",
+    "focus": "Aging biology, geriatric health, frailty and age-associated disease research.",
+    "website": "https://www.ncgg.go.jp/research/lab/"
+  },
+  {
+    "id": "hku-sau-po",
+    "name": "University of Hong Kong Sau Po Centre on Ageing",
+    "location": "Hong Kong",
+    "lat": 22.2831,
+    "lng": 114.1377,
+    "type": "Research center",
+    "focus": "Social gerontology, age-friendly communities and healthy aging research.",
+    "website": "https://ageing.hku.hk/"
+  },
+  {
+    "id": "cuhk-healthy-ageing",
+    "name": "Chinese University of Hong Kong Centre for Healthy Ageing",
+    "location": "Hong Kong",
+    "lat": 22.4197,
+    "lng": 114.2066,
+    "type": "Research center",
+    "focus": "Healthy aging research spanning community health, function and clinical geriatrics.",
+    "website": "https://cuhk.edu.hk/med/shhcgg/healthyageing/aboutthecentre.html"
+  },
+  {
+    "id": "peking-ageing",
+    "name": "Peking University Cross-disciplinary Center for Aging and Health",
+    "location": "Beijing, China",
+    "lat": 39.991,
+    "lng": 116.3275,
+    "type": "Research center",
+    "focus": "Interdisciplinary research on aging, population health and age-related health systems.",
+    "website": "https://www.cchds.pku.edu.cn/english/Research_Field/Cross_disciplinary_Center_for_Aging_Health/Introduction.htm"
+  },
+  {
+    "id": "iisc-longevity",
+    "name": "Longevity India at the Indian Institute of Science",
+    "location": "Bengaluru, India",
+    "lat": 13.0219,
+    "lng": 77.5671,
+    "type": "Academic research program",
+    "focus": "Aging research across biology, population cohorts and translation to healthspan.",
+    "website": "https://www.longevity.iisc.ac.in/",
+    "sources": [
+      "https://www.iisc.ac.in/events/iisc-launches-longevity-india-initiative-to-pioneer-ageing-research-in-india/"
+    ]
+  },
+  {
+    "id": "iips-ageing",
+    "name": "International Institute for Population Sciences Centre for Ageing Studies",
+    "location": "Mumbai, India",
+    "lat": 19.05,
+    "lng": 72.9116,
+    "type": "Research center",
+    "focus": "Population aging and longitudinal research on the health and wellbeing of older adults in India.",
+    "website": "https://www.iipsindia.ac.in/content/centre-for-ageing-studies"
+  },
+  {
+    "id": "bar-ilan-cohen",
+    "name": "Bar-Ilan University Haim Cohen Lab",
+    "location": "Ramat Gan, Israel",
+    "lat": 32.0679,
+    "lng": 34.8433,
+    "type": "Research lab",
+    "focus": "Metabolic pathways that regulate aging, health and longevity.",
+    "website": "https://www.haimcohenlab.com/",
+    "sources": [
+      "https://life-sciences.biu.ac.il/en/node/641"
+    ]
+  },
+  {
+    "id": "technion-itechage",
+    "name": "iTechAge – Technion Healthy Aging Institute",
+    "location": "Haifa, Israel",
+    "lat": 32.7765,
+    "lng": 35.0229,
+    "type": "Research institute",
+    "focus": "Technology and research to support health, independence and quality of life in aging.",
+    "website": "https://healthyaging.twix.technion.ac.il/"
+  },
+  {
+    "id": "ubc-healthy-aging",
+    "name": "UBC Edwin S.H. Leong Centre for Healthy Aging",
+    "location": "Vancouver, BC, Canada",
+    "lat": 49.2633,
+    "lng": -123.249,
+    "type": "Research center",
+    "focus": "Interdisciplinary healthy aging research spanning biology, clinical practice and communities.",
+    "website": "https://healthyaging.med.ubc.ca/"
+  },
+  {
+    "id": "mcgill-mcsa",
+    "name": "McGill University Research Centre for Studies in Aging",
+    "location": "Montréal, QC, Canada",
+    "lat": 45.5019,
+    "lng": -73.6187,
+    "type": "Research center",
+    "focus": "Research on brain aging, cognition and related neurodegenerative disorders.",
+    "website": "https://www.mcsa.ca/"
+  },
+  {
+    "id": "western-ccaa",
+    "name": "Western University Canadian Centre for Activity and Aging",
+    "location": "London, ON, Canada",
+    "lat": 43.0083,
+    "lng": -81.2727,
+    "type": "Research center",
+    "focus": "Physical activity, mobility and function in healthy aging.",
+    "website": "https://www.uwo.ca/ccaa/research/index.html"
+  },
+  {
+    "id": "mcmaster-gilbrea",
+    "name": "McMaster Gilbrea Centre for Studies in Aging",
+    "location": "Hamilton, ON, Canada",
+    "lat": 43.2634,
+    "lng": -79.9175,
+    "type": "Research center",
+    "focus": "Social and policy research to improve the lives of older people.",
+    "website": "https://gilbrea.mcmaster.ca/"
+  },
+  {
+    "id": "ottawa-life",
+    "name": "University of Ottawa LIFE Research Institute",
+    "location": "Ottawa, ON, Canada",
+    "lat": 45.4231,
+    "lng": -75.6831,
+    "type": "Research institute",
+    "focus": "Interdisciplinary research on aging and the life course.",
+    "website": "https://www.uottawa.ca/research-innovation/life/about-lri"
+  },
+  {
+    "id": "monash-ncha",
+    "name": "Monash University National Centre for Healthy Ageing",
+    "location": "Melbourne, Australia",
+    "lat": -38.1521,
+    "lng": 145.1358,
+    "type": "Research center",
+    "focus": "Ageing, research translation and new models of care.",
+    "website": "https://www.monash.edu/medicine/national-centre-for-healthy-ageing/home"
+  },
+  {
+    "id": "sydney-hba",
+    "name": "University of Sydney Healthy Brain Ageing Research",
+    "location": "Sydney, Australia",
+    "lat": -33.8874,
+    "lng": 151.1827,
+    "type": "Academic research program",
+    "focus": "Brain aging, cognitive health and prevention of dementia.",
+    "website": "https://www.sydney.edu.au/brain-mind/our-research/ageing-and-neurodegeneration/alzheimers-and-neurodegeneration/healthy-brain-ageing.html"
+  },
+  {
+    "id": "massey-hart",
+    "name": "Massey University Health and Ageing Research Team",
+    "location": "Palmerston North, New Zealand",
+    "lat": -40.3837,
+    "lng": 175.6153,
+    "type": "Research group",
+    "focus": "Longitudinal research on health and wellbeing as New Zealanders age.",
+    "website": "https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-humanities-and-social-sciences/research-in-the-college-of-humanities-and-social-sciences/psychology-research/health-and-ageing-research-team-hart/"
+  },
+  {
+    "id": "uct-aging-africa",
+    "name": "Albertina and Walter Sisulu Institute of Ageing in Africa",
+    "location": "Cape Town, South Africa",
+    "lat": -33.9414,
+    "lng": 18.4625,
+    "type": "Research institute",
+    "focus": "Multidisciplinary research on health, social issues and aging in African populations.",
+    "website": "https://health.uct.ac.za/institute-ageing"
+  },
+  {
+    "id": "usp-dna-longevo",
+    "name": "University of São Paulo DNA Longevo Project",
+    "location": "São Paulo, Brazil",
+    "lat": -23.5611,
+    "lng": -46.7309,
+    "type": "Academic research program",
+    "focus": "Genetic research on healthy aging and exceptional longevity.",
+    "website": "https://www.genoma.ib.usp.br/projeto-dna-longevo/279"
+  },
+  {
+    "id": "chile-care",
+    "name": "UC Chile Center for Aging and Regeneration",
+    "location": "Santiago, Chile",
+    "lat": -33.4404,
+    "lng": -70.6392,
+    "type": "Research center",
+    "focus": "Basis of aging and degeneration and their relationship to tissue regeneration.",
+    "website": "https://pregrado.bio.uc.cl/investigacion/institutos-y-centros/centro-de-envejecimiento-y-regeneracion/"
+  },
+  {
+    "id": "mexico-inger",
+    "name": "Instituto Nacional de Geriatría",
+    "location": "Mexico City, Mexico",
+    "lat": 19.2915,
+    "lng": -99.1675,
+    "type": "Research institute",
+    "focus": "Geriatric health and foundational and applied research on aging in Mexico.",
+    "website": "https://www.gob.mx/inger/articulos/instituto-nacional-de-geriatria",
+    "sources": [
+      "https://www.gob.mx/salud/prensa/096-laboratorio-de-biologia-del-envejecimiento-desarrolla-estrategias-para-envejecer-con-mayor-bienestar"
+    ]
+  },
+  {
+    "id": "columbia-roybal",
+    "name": "Columbia Roybal Center for Fearless Behavior Change",
+    "location": "New York, NY",
+    "lat": 40.842,
+    "lng": -73.9415,
+    "type": "Research center",
+    "focus": "Behavioral interventions to reduce avoidance of healthy behaviors and chronic disease care among older adults.",
+    "website": "https://www.columbiacardiology.org/research/research-centers-and-programs/center-behavioral-cardiovascular-health/our-research/columbia-roybal-center-fearless-behavior-change",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "cornell-tripll",
+    "name": "Weill Cornell Translational Research Institute for Pain in Later Life",
+    "location": "New York, NY",
+    "lat": 40.7644,
+    "lng": -73.9547,
+    "type": "Research center",
+    "focus": "Development and evaluation of approaches to prevent and manage pain in later life.",
+    "website": "https://tripll.org/",
+    "sources": [
+      "https://tripll.org/contact/"
+    ]
+  },
+  {
+    "id": "nber-roybal",
+    "name": "NBER Roybal Center for Behavior Change in Health",
+    "location": "Cambridge, MA",
+    "lat": 42.3763,
+    "lng": -71.1191,
+    "type": "Research center",
+    "focus": "Behavioral economics research on health behaviors and healthy aging.",
+    "website": "https://www.nber.org/programs-projects/projects-and-centers/nber-roybal-center-behavior-change-health",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "penn-roybal",
+    "name": "Penn Roybal Center on Behavioral Economics and Health",
+    "location": "Philadelphia, PA",
+    "lat": 39.9488,
+    "lng": -75.1952,
+    "type": "Research center",
+    "focus": "Behavioral economics and interventions to improve health in older adults.",
+    "website": "https://chibe.upenn.edu/about/the-penn-roybal-center-on-behavioral-economics-and-health/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "uth-roybal",
+    "name": "UTHealth Houston Roybal Center for Elder Mistreatment Intervention Research",
+    "location": "Houston, TX",
+    "lat": 29.7038,
+    "lng": -95.4075,
+    "type": "Research center",
+    "focus": "Testing interventions to prevent and respond to mistreatment of older adults.",
+    "website": "https://www.uth.edu/elder-mistreatment/about/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "brigham-roybal",
+    "name": "Brigham and Women’s Roybal Center for Therapeutic Optimization",
+    "location": "Boston, MA",
+    "lat": 42.3358,
+    "lng": -71.1083,
+    "type": "Research center",
+    "focus": "Behavioral research on medication use, prescribing and adherence in older adults.",
+    "website": "https://www.c4hds.org/roybal-center",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "usc-yale-roybal",
+    "name": "USC–Yale Roybal Center for Behavioral Interventions in Aging",
+    "location": "Los Angeles, CA",
+    "lat": 34.0224,
+    "lng": -118.288,
+    "type": "Research center",
+    "focus": "Development of behavioral interventions for health and wellbeing in older adults.",
+    "website": "https://schaeffer.usc.edu/topics/healthcare-decision-making/usc-yale-roybal-center-for-behavioral-interventions-in-aging/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "asu-roybal",
+    "name": "Arizona State University Roybal Center for Older Adults Living Alone with Cognitive Decline",
+    "location": "Tempe, AZ",
+    "lat": 33.4242,
+    "lng": -111.9281,
+    "type": "Research center",
+    "focus": "Technology-enabled behavioral and lifestyle interventions for cognitive health and quality of life.",
+    "website": "https://nursingandhealth.asu.edu/roybal",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "emory-roybal",
+    "name": "Emory Roybal Center for Dementia Caregiving Mastery",
+    "location": "Atlanta, GA",
+    "lat": 33.7934,
+    "lng": -84.3236,
+    "type": "Research center",
+    "focus": "Testing interventions that support caregivers and people living with dementia.",
+    "website": "https://www.emorycaregiving.org/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "minnesota-roybal-embrace",
+    "name": "University of Minnesota EMBRACE Roybal Center",
+    "location": "Minneapolis, MN",
+    "lat": 44.9729,
+    "lng": -93.2333,
+    "type": "Research center",
+    "focus": "Behavioral studies to improve the care experience for people with dementia and caregivers.",
+    "website": "https://experts.umn.edu/en/projects/establishing-mechanisms-of-benefit-to-reinforce-the-alzheimers-ca/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "mgh-roybal",
+    "name": "Mass General Roybal Center for Behavioral Dyadic Research in Dementia",
+    "location": "Boston, MA",
+    "lat": 42.3625,
+    "lng": -71.0687,
+    "type": "Research center",
+    "focus": "Behavioral interventions involving people living with dementia and their care partners.",
+    "website": "https://mghconfide.org/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "uic-roybal",
+    "name": "UIC Midwest Roybal Center for Health Promotion and Translation",
+    "location": "Chicago, IL",
+    "lat": 41.8692,
+    "lng": -87.6729,
+    "type": "Research center",
+    "focus": "Behavioral health promotion and supportive interventions in aging and dementia.",
+    "website": "https://midwestroybalcenter.uic.edu/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "northwell-roybal",
+    "name": "Northwell Roybal Center for Personalized Trials",
+    "location": "Manhasset, NY",
+    "lat": 40.772,
+    "lng": -73.7013,
+    "type": "Research center",
+    "focus": "Personalized trials promoting physical activity in people with dementia and caregivers.",
+    "website": "https://www.northwellroybalcenter.com/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "umich-roybal",
+    "name": "University of Michigan Roybal Center for Promoting Adherence to Behavior Change and Enhancing Cognitive Function",
+    "location": "Ann Arbor, MI",
+    "lat": 42.2794,
+    "lng": -83.7402,
+    "type": "Research center",
+    "focus": "Behavior-change research aimed at adherence to activities that support cognitive health.",
+    "website": "https://roybal.umich.edu/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "ucsf-roybal",
+    "name": "UCSF Neuroscape Roybal Center for Cognitive Interventions in Aging",
+    "location": "San Francisco, CA",
+    "lat": 37.7625,
+    "lng": -122.459,
+    "type": "Research center",
+    "focus": "Development and evaluation of cognitive interventions for older adults.",
+    "website": "https://neuroscape.ucsf.edu/roybal-center/",
+    "sources": [
+      "https://www.roybalniaresearchcenters.org/our-network"
+    ]
+  },
+  {
+    "id": "altos-bay-area",
+    "name": "Altos Labs · Bay Area Institute of Science",
+    "location": "Redwood City, CA",
+    "lat": 37.53859,
+    "lng": -122.25118,
+    "type": "Biotech company",
+    "focus": "Cell rejuvenation research to restore cell health and resilience.",
+    "website": "https://www.altoslabs.com/",
+    "address": "2600 Bridge Parkway, Redwood City, CA 94065",
+    "sources": [
+      "https://www.altoslabs.com/contact"
+    ]
+  },
+  {
+    "id": "calico",
+    "name": "Calico Life Sciences",
+    "location": "South San Francisco, CA",
+    "lat": 37.6643,
+    "lng": -122.39491,
+    "type": "Biotech company",
+    "focus": "Basic aging biology and therapies for age-related diseases.",
+    "website": "https://www.calicolabs.com/",
+    "address": "1170 Veterans Blvd, South San Francisco, CA 94080",
+    "sources": [
+      "https://www.calicolabs.com/contact-us/"
+    ]
+  },
+  {
+    "id": "newlimit",
+    "name": "NewLimit",
+    "location": "South San Francisco, CA",
+    "lat": 37.6547,
+    "lng": -122.4077,
+    "type": "Biotech company",
+    "focus": "Epigenetic reprogramming to restore youthful cell function.",
+    "website": "https://www.newlimit.com/",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1977037/000197703725000002/xslFormDX01/primary_doc.xml"
+    ]
+  },
+  {
+    "id": "bioage-labs",
+    "name": "BioAge Labs",
+    "location": "Emeryville, CA",
+    "lat": 37.84101,
+    "lng": -122.28976,
+    "type": "Biotech company",
+    "focus": "Drug discovery for metabolic diseases informed by human aging biology.",
+    "website": "https://bioagelabs.com/",
+    "address": "5885 Hollis Street, Emeryville, CA 94608",
+    "sources": [
+      "https://bioagelabs.com/team"
+    ]
+  },
+  {
+    "id": "aeovian",
+    "name": "Aeovian Pharmaceuticals",
+    "location": "Berkeley, CA",
+    "lat": 37.85824,
+    "lng": -122.24396,
+    "type": "Biotech company",
+    "focus": "Selective mTORC1 inhibitors for rare and age-related diseases.",
+    "website": "https://www.aeovian.com/about-1",
+    "address": "2930 Domingo Avenue, Berkeley, CA 94705",
+    "sources": [
+      "https://www.aeovian.com/contact-5"
+    ]
+  },
+  {
+    "id": "gordian",
+    "name": "Gordian Biotechnology",
+    "location": "South San Francisco, CA",
+    "lat": 37.6542,
+    "lng": -122.39088,
+    "type": "Biotech company",
+    "focus": "In vivo discovery of therapeutic targets for age-related diseases.",
+    "website": "https://www.gordian.bio/company/",
+    "address": "486 Cabot Road, South San Francisco, CA 94080",
+    "sources": [
+      "https://www.gordian.bio/contact/"
+    ]
+  },
+  {
+    "id": "generation-lab",
+    "name": "Generation Lab",
+    "location": "Burlingame, CA",
+    "lat": 37.60158,
+    "lng": -122.37033,
+    "type": "Diagnostics company",
+    "focus": "DNA methylation tests for biological aging across organ systems.",
+    "website": "https://www.generationlab.com/about",
+    "address": "1701 Old Bayshore Highway, Burlingame, CA 94010"
+  },
+  {
+    "id": "revel-pharmaceuticals",
+    "name": "Revel Pharmaceuticals",
+    "location": "San Francisco, CA",
+    "lat": 37.76875,
+    "lng": -122.39052,
+    "type": "Biotech company",
+    "focus": "Engineered enzymes designed to reverse age-related glycation damage.",
+    "website": "https://revelpharmaceuticals.com/",
+    "address": "550 Gene Friend Way, San Francisco, CA 94158",
+    "sources": [
+      "https://revelpharmaceuticals.com/cmlase"
+    ]
+  },
+  {
+    "id": "loyal",
+    "name": "Loyal",
+    "location": "San Francisco, CA",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "type": "Veterinary biotech company",
+    "focus": "Develops canine medicines designed to extend dogs’ healthy lifespan.",
+    "website": "https://loyal.com/about",
+    "sources": [
+      "https://loyal.com/clinical-trials"
+    ]
+  },
+  {
+    "id": "cyclarity",
+    "name": "Cyclarity Therapeutics",
+    "location": "Novato, CA",
+    "lat": 38.12154,
+    "lng": -122.56649,
+    "type": "Biotech company",
+    "focus": "Studies drugs designed to clear oxidized cholesterol involved in atherosclerosis.",
+    "website": "https://cyclaritytx.com/",
+    "address": "8001 Redwood Blvd, Novato, CA 94945",
+    "sources": [
+      "https://cyclaritytx.com/contact-us/"
+    ]
+  },
+  {
+    "id": "alkahest",
+    "name": "Alkahest",
+    "location": "San Carlos, CA",
+    "lat": 37.5072,
+    "lng": -122.2605,
+    "type": "Biotech company",
+    "focus": "Studies plasma proteins and therapies for age-related diseases.",
+    "website": "https://www.alkahest.com/",
+    "address": "75 Shoreway Road, San Carlos, CA 94070",
+    "sources": [
+      "https://www.alkahest.com/contact/"
+    ]
+  },
+  {
+    "id": "rejuvenate-bio",
+    "name": "Rejuvenate Bio",
+    "location": "Encinitas, CA",
+    "lat": 33.05228,
+    "lng": -117.26107,
+    "type": "Biotech company",
+    "focus": "Gene therapies targeting pathways involved in age-related disease.",
+    "website": "https://rejuvenatebio.com/",
+    "address": "270 N El Camino Real, Encinitas, CA 92024",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1859067/000185906726000008/xslC_X01/primary_doc.xml"
+    ]
+  },
+  {
+    "id": "oisin-lab",
+    "name": "Oisín Biotechnologies · R&D Lab",
+    "location": "San Diego, CA",
+    "lat": 32.90197,
+    "lng": -117.23994,
+    "type": "Biotech company",
+    "focus": "Genetic medicines for muscle loss and other mechanisms of age-related decline.",
+    "website": "https://www.oisinbio.com/",
+    "address": "3040 Science Park Road, San Diego, CA 92121"
+  },
+  {
+    "id": "life-biosciences",
+    "name": "Life Biosciences",
+    "location": "Boston, MA",
+    "lat": 42.35143,
+    "lng": -71.06993,
+    "type": "Biotech company",
+    "focus": "Cellular rejuvenation and therapies targeting mechanisms of age-related disease.",
+    "website": "https://www.lifebiosciences.com/",
+    "address": "75 Park Plaza, Boston, MA 02116",
+    "sources": [
+      "https://www.lifebiosciences.com/contact/"
+    ]
+  },
+  {
+    "id": "animal-biosciences",
+    "name": "Animal Biosciences",
+    "location": "Boston, MA",
+    "lat": 42.34834,
+    "lng": -71.08758,
+    "type": "Veterinary biotech company",
+    "focus": "Research and product development for healthy aging in companion dogs.",
+    "website": "https://animalbioscience.com/for-vets/",
+    "address": "361 Newbury Street, Boston, MA 02115"
+  },
+  {
+    "id": "samsara-boston",
+    "name": "Samsara Therapeutics · Headquarters",
+    "location": "Boston, MA",
+    "lat": 42.35689,
+    "lng": -71.05699,
+    "type": "Biotech company",
+    "focus": "Autophagy-enhancing drug discovery for neurodegeneration.",
+    "website": "https://samsaratherapeutics.com/",
+    "address": "50 Milk Street, Boston, MA 02108"
+  },
+  {
+    "id": "cambrian-bio",
+    "name": "Cambrian Bio",
+    "location": "New York, NY",
+    "lat": 40.7308,
+    "lng": -73.9913,
+    "type": "Biotech company",
+    "focus": "A pipeline of investigational medicines targeting aging biology.",
+    "website": "https://www.cambrianbio.com/",
+    "sources": [
+      "https://www.cambrianbio.com/privacy-policy"
+    ]
+  },
+  {
+    "id": "repair-biotechnologies",
+    "name": "Repair Biotechnologies",
+    "location": "Syracuse, NY",
+    "lat": 43.04856,
+    "lng": -76.13901,
+    "type": "Biotech company",
+    "focus": "Develops medicines designed to break down intracellular cholesterol in atherosclerosis.",
+    "website": "https://www.repairbiotechnologies.com/",
+    "address": "841 East Fayette Street, Syracuse, NY 13210",
+    "sources": [
+      "https://www.repairbiotechnologies.com/careers/"
+    ]
+  },
+  {
+    "id": "lento-bio",
+    "name": "Lento Bio",
+    "location": "Syracuse, NY",
+    "lat": 43.0481,
+    "lng": -76.1474,
+    "type": "Biotech company",
+    "focus": "Targets damaged long-lived proteins, starting with age-related loss of near vision.",
+    "website": "https://lentobio.com/investors/"
+  },
+  {
+    "id": "trudiagnostic",
+    "name": "TruDiagnostic",
+    "location": "Lexington, KY",
+    "lat": 38.0097,
+    "lng": -84.538,
+    "type": "Diagnostics company",
+    "focus": "DNA methylation testing and development of biological aging measures.",
+    "website": "https://www.trudiagnostic.com/"
+  },
+  {
+    "id": "jinfiniti",
+    "name": "Jinfiniti Precision Medicine",
+    "location": "Augusta, GA",
+    "lat": 33.4732,
+    "lng": -81.98132,
+    "type": "Diagnostics company",
+    "focus": "Cellular aging biomarker testing and NAD metabolism research.",
+    "website": "https://www.jinfiniti.com/aging-science/",
+    "address": "1235 Walton Way, Augusta, GA 30901",
+    "sources": [
+      "https://www.jinfiniti.com/contact-us/"
+    ]
+  },
+  {
+    "id": "klothea",
+    "name": "Klothea Bio",
+    "location": "Miami, FL",
+    "lat": 25.81333,
+    "lng": -80.19936,
+    "type": "Biotech company",
+    "focus": "Investigates Klotho mRNA therapeutics for age-related disease.",
+    "website": "https://klothea.com/",
+    "address": "195 NW 40th Street, Miami, FL 33127",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/2042705/000204270526000005/xslFormDX01/primary_doc.xml"
+    ]
+  },
+  {
+    "id": "samsara-oxford",
+    "name": "Samsara Therapeutics · Research Hub",
+    "location": "Oxford, UK",
+    "lat": 51.7614,
+    "lng": -1.1935,
+    "type": "Biotech company",
+    "focus": "Research and development of autophagy-enhancing drugs for neurodegeneration.",
+    "website": "https://samsaratherapeutics.com/",
+    "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/12352025/officers"
+    ]
+  },
+  {
+    "id": "shift-bioscience",
+    "name": "Shift Bioscience",
+    "location": "Cambridge, UK",
+    "lat": 52.2054,
+    "lng": 0.1218,
+    "type": "Biotech company",
+    "focus": "AI-assisted therapeutic target discovery at the intersection of aging and disease.",
+    "website": "https://shiftbioscience.com/",
+    "sources": [
+      "https://shiftbioscience.com/privacy-policy/"
+    ]
+  },
+  {
+    "id": "senisca",
+    "name": "SENISCA",
+    "location": "Exeter, UK",
+    "lat": 50.7372,
+    "lng": -3.5343,
+    "type": "Biotech company",
+    "focus": "RNA-based approaches to modulate cellular senescence in age-related disease.",
+    "website": "https://www.senisca.com/",
+    "sources": [
+      "https://www.exeter.ac.uk/faculties/hls/business/senisca/"
+    ]
+  },
+  {
+    "id": "magnitude",
+    "name": "Magnitude Biosciences",
+    "location": "Sedgefield, UK",
+    "lat": 54.6625,
+    "lng": -1.436,
+    "type": "Research services company",
+    "focus": "Automated model-organism screening for drug discovery and healthy-aging research.",
+    "website": "https://magnitudebiosciences.com/",
+    "sources": [
+      "https://magnitudebiosciences.com/contact/"
+    ]
+  },
+  {
+    "id": "glycanage",
+    "name": "GlycanAge",
+    "location": "Newcastle upon Tyne, UK",
+    "lat": 54.9722,
+    "lng": -1.624,
+    "type": "Diagnostics company",
+    "focus": "Immunoglobulin glycan profiling to study immune aging.",
+    "website": "https://glycanage.com/",
+    "sources": [
+      "https://glycanage.com/legal/terms-and-conditions"
+    ]
+  },
+  {
+    "id": "genflow-london",
+    "name": "Genflow Biosciences · Headquarters",
+    "location": "London, UK",
+    "lat": 51.5118,
+    "lng": -0.1392,
+    "type": "Biotech company",
+    "focus": "Develops gene therapies targeting biological aging and age-related disease.",
+    "website": "https://genflowbio.com/",
+    "sources": [
+      "https://genflowbio.com/contact/"
+    ]
+  },
+  {
+    "id": "genflow-belgium",
+    "name": "Genflow Biosciences · R&D",
+    "location": "Charleroi, Belgium",
+    "lat": 50.4707,
+    "lng": 4.4769,
+    "type": "Biotech company",
+    "focus": "Research into gene therapies addressing biological aging.",
+    "website": "https://genflowbio.com/",
+    "sources": [
+      "https://genflowbio.com/contact/"
+    ]
+  },
+  {
+    "id": "rejuvenate-biomed",
+    "name": "Rejuvenate Biomed",
+    "location": "Diepenbeek, Belgium",
+    "lat": 50.9272,
+    "lng": 5.3942,
+    "type": "Biotech company",
+    "focus": "Develops combination medicines for healthy aging and age-related disease.",
+    "website": "https://www.rejuvenatebiomed.com/en"
+  },
+  {
+    "id": "cleara-biotech",
+    "name": "Cleara Biotech",
+    "location": "Utrecht, Netherlands",
+    "lat": 52.084,
+    "lng": 5.1749,
+    "type": "Biotech company",
+    "focus": "Develops therapies targeting senescent cells in age-related disease.",
+    "website": "https://www.clearabiotech.com/",
+    "sources": [
+      "https://www.clearabiotech.com/contact/"
+    ]
+  },
+  {
+    "id": "centenara-labs",
+    "name": "Centenara Labs",
+    "location": "Baar, Switzerland",
+    "lat": 47.1964,
+    "lng": 8.5285,
+    "type": "Biotech company",
+    "focus": "Develops a portfolio of investigational therapies targeting hallmarks of aging.",
+    "website": "https://centenara.com/"
+  },
+  {
+    "id": "amazentis",
+    "name": "Amazentis · Timeline",
+    "location": "Lausanne, Switzerland",
+    "lat": 46.5191,
+    "lng": 6.5668,
+    "type": "Life sciences company",
+    "focus": "Studies cellular nutrition for mitochondrial health and muscle function during aging.",
+    "website": "https://www.amazentis.com/"
+  },
+  {
+    "id": "gero",
+    "name": "Gero",
+    "location": "Singapore",
+    "lat": 1.281,
+    "lng": 103.8496,
+    "type": "Biotech company",
+    "focus": "AI-assisted research into aging biology and therapies for age-related disease.",
+    "website": "https://www.gero.ai/",
+    "sources": [
+      "https://www.gero.ai/contact"
+    ]
+  },
+  {
+    "id": "klotho-sciences",
+    "name": "Klotho Sciences",
+    "location": "Seoul, South Korea",
+    "lat": 37.592,
+    "lng": 127.0549,
+    "type": "Biotech company",
+    "focus": "Investigates mitochondrial restoration and longevity proteins in degenerative disease.",
+    "website": "https://www.klothosciences.com/"
+  },
+  {
+    "id": "qgenetics",
+    "name": "Qgenetics",
+    "location": "Seoul, South Korea",
+    "lat": 37.5966,
+    "lng": 127.0528,
+    "type": "Biotech company",
+    "focus": "Regenerative approaches to age-related bone loss and declining tissue function.",
+    "website": "https://qgenetics.bio/"
+  },
+  {
+    "id": "time-traveler",
+    "name": "Time Traveler",
+    "location": "Tokyo, Japan",
+    "lat": 35.7114,
+    "lng": 139.7799,
+    "type": "Biotech company",
+    "focus": "Investigates ways to modulate a signaling protein implicated in aging.",
+    "website": "https://ttraveler.jp/about/index.html"
+  },
+  {
+    "id": "centarix",
+    "name": "Centarix Biotech",
+    "location": "Jerusalem, Israel",
+    "lat": 31.801,
+    "lng": 35.2124,
+    "type": "Biotech company",
+    "focus": "Develops biological age diagnostics and researches aging mechanisms.",
+    "website": "https://www.centarix.com/"
+  },
+  {
+    "id": "rejuvenrx",
+    "name": "RejuvenRx",
+    "location": "Montréal, Canada",
+    "lat": 45.5017,
+    "lng": -73.5673,
+    "type": "Biotech company",
+    "focus": "Develops treatments targeting hematopoietic stem-cell aging and immune decline.",
+    "website": "https://www.rejuvenrx.com/"
+  },
+  {
+    "id": "l3-labs",
+    "name": "L3 Labs",
+    "location": "Sydney, Australia",
+    "lat": -33.8898,
+    "lng": 151.1873,
+    "type": "Biotech company",
+    "focus": "Develops medicines intended to extend cognitive healthspan.",
+    "website": "https://l3labs.bio/company"
+  },
+  {
+    "id": "cenegenics-atlanta",
+    "name": "Cenegenics — Atlanta",
+    "location": "Atlanta, GA",
+    "lat": 33.9235,
+    "lng": -84.3357,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/atlanta/"
+  },
+  {
+    "id": "cenegenics-beverly-hills",
+    "name": "Cenegenics — Beverly Hills",
+    "location": "Beverly Hills, CA",
+    "lat": 34.06893,
+    "lng": -118.40449,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/beverly-hills/"
+  },
+  {
+    "id": "cenegenics-chicago",
+    "name": "Cenegenics — Chicago",
+    "location": "Chicago, IL",
+    "lat": 41.8901,
+    "lng": -87.6246,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/chicago/"
+  },
+  {
+    "id": "cenegenics-cleveland",
+    "name": "Cenegenics — Cleveland",
+    "location": "Cleveland, OH",
+    "lat": 41.49366,
+    "lng": -81.70543,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/cleveland/"
+  },
+  {
+    "id": "cenegenics-dallas",
+    "name": "Cenegenics — Dallas",
+    "location": "Dallas, TX",
+    "lat": 32.81349,
+    "lng": -96.80051,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/dallas/"
+  },
+  {
+    "id": "cenegenics-denver",
+    "name": "Cenegenics — Denver",
+    "location": "Greenwood Village, CO",
+    "lat": 39.60006,
+    "lng": -104.89018,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/denver/"
+  },
+  {
+    "id": "cenegenics-houston",
+    "name": "Cenegenics — Houston",
+    "location": "Houston, TX",
+    "lat": 29.73264,
+    "lng": -95.43157,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/houston/"
+  },
+  {
+    "id": "cenegenics-jacksonville",
+    "name": "Cenegenics — Jacksonville",
+    "location": "Jacksonville, FL",
+    "lat": 30.23196,
+    "lng": -81.51127,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/jacksonville/"
+  },
+  {
+    "id": "cenegenics-las-vegas",
+    "name": "Cenegenics — Las Vegas",
+    "location": "Las Vegas, NV",
+    "lat": 36.16901,
+    "lng": -115.28694,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/las-vegas/"
+  },
+  {
+    "id": "cenegenics-miami",
+    "name": "Cenegenics — Miami",
+    "location": "Coral Gables, FL",
+    "lat": 25.76047,
+    "lng": -80.2591,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/miami/"
+  },
+  {
+    "id": "cenegenics-new-york",
+    "name": "Cenegenics — New York",
+    "location": "New York, NY",
+    "lat": 40.76247,
+    "lng": -73.97424,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/new-york/"
+  },
+  {
+    "id": "cenegenics-park-city",
+    "name": "Cenegenics — Park City",
+    "location": "Park City, UT",
+    "lat": 40.72438,
+    "lng": -111.53913,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/park-city/"
+  },
+  {
+    "id": "cenegenics-philadelphia",
+    "name": "Cenegenics — Philadelphia",
+    "location": "Berwyn, PA",
+    "lat": 40.06194,
+    "lng": -75.45928,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/philadelphia/"
+  },
+  {
+    "id": "cenegenics-phoenix",
+    "name": "Cenegenics — Phoenix",
+    "location": "Scottsdale, AZ",
+    "lat": 33.56981,
+    "lng": -111.88451,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/phoenix/"
+  },
+  {
+    "id": "cenegenics-sanfrancisco",
+    "name": "Cenegenics — San Francisco Bay Area",
+    "location": "Walnut Creek, CA",
+    "lat": 37.89876,
+    "lng": -122.06336,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/sanfrancisco/"
+  },
+  {
+    "id": "cenegenics-puerto-rico",
+    "name": "Cenegenics — San Juan",
+    "location": "San Juan, Puerto Rico",
+    "lat": 18.45388,
+    "lng": -66.07957,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/puerto-rico/"
+  },
+  {
+    "id": "cenegenics-alaska",
+    "name": "Cenegenics — Alaska",
+    "location": "Soldotna, AK",
+    "lat": 60.49925,
+    "lng": -150.90417,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/alaska/"
+  },
+  {
+    "id": "cenegenics-tulsa",
+    "name": "Cenegenics — Tulsa",
+    "location": "Tulsa, OK",
+    "lat": 36.011,
+    "lng": -95.8884,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/tulsa/"
+  },
+  {
+    "id": "cenegenics-washington",
+    "name": "Cenegenics — Washington, DC Area",
+    "location": "McLean, VA",
+    "lat": 38.92225,
+    "lng": -77.22909,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.com/washington/"
+  },
+  {
+    "id": "human-longevity-san-diego",
+    "name": "Human Longevity — San Diego",
+    "location": "San Diego, CA",
+    "lat": 32.87683,
+    "lng": -117.20853,
+    "type": "Longevity practice",
+    "focus": "Precision medicine, preventive health assessments, and longitudinal care.",
+    "website": "https://www.humanlongevity.com/locations/"
+  },
+  {
+    "id": "human-longevity-bay-area",
+    "name": "Human Longevity — San Francisco Bay Area",
+    "location": "South San Francisco, CA",
+    "lat": 37.6568,
+    "lng": -122.40075,
+    "type": "Longevity practice",
+    "focus": "Precision medicine, preventive health assessments, and longitudinal care.",
+    "website": "https://www.humanlongevity.com/locations/"
+  },
+  {
+    "id": "fountain-life-dallas",
+    "name": "Fountain Life — Dallas",
+    "location": "The Colony, TX",
+    "lat": 33.0753,
+    "lng": -96.86217,
+    "type": "Longevity practice",
+    "focus": "Preventive diagnostics and physician-led healthspan programs.",
+    "website": "https://www.fountainlife.com/location/dallas"
+  },
+  {
+    "id": "fountain-life-orlando",
+    "name": "Fountain Life — Orlando",
+    "location": "Orlando, FL",
+    "lat": 28.3628,
+    "lng": -81.2772,
+    "type": "Longevity practice",
+    "focus": "Preventive diagnostics and physician-led healthspan programs.",
+    "website": "https://www.fountainlife.com/location/orlando"
+  },
+  {
+    "id": "fountain-life-naples",
+    "name": "Fountain Life — Naples",
+    "location": "Naples, FL",
+    "lat": 26.27231,
+    "lng": -81.79953,
+    "type": "Longevity practice",
+    "focus": "Preventive diagnostics and physician-led healthspan programs.",
+    "website": "https://www.fountainlife.com/location/naples"
+  },
+  {
+    "id": "fountain-life-new-york",
+    "name": "Fountain Life — New York",
+    "location": "White Plains, NY",
+    "lat": 41.02112,
+    "lng": -73.72693,
+    "type": "Longevity practice",
+    "focus": "Preventive diagnostics and physician-led healthspan programs.",
+    "website": "https://www.fountainlife.com/location/new-york"
+  },
+  {
+    "id": "fountain-life-houston",
+    "name": "Fountain Life — Houston",
+    "location": "Houston, TX",
+    "lat": 29.74658,
+    "lng": -95.45404,
+    "type": "Longevity practice",
+    "focus": "Preventive diagnostics and physician-led healthspan programs.",
+    "website": "https://www.fountainlife.com/location/houston"
+  },
+  {
+    "id": "cenegenics-mexico-city",
+    "name": "Cenegenics México",
+    "location": "Mexico City, Mexico",
+    "lat": 19.35685,
+    "lng": -99.28393,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenics.mx/"
+  },
+  {
+    "id": "cenegenics-bogota",
+    "name": "Cenegenics Bogotá",
+    "location": "Bogotá, Colombia",
+    "lat": 4.69,
+    "lng": -74.041,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive assessments and healthspan programs.",
+    "website": "https://cenegenicsbogota.com/contacto-clinica-antienvejecimiento/"
+  },
+  {
+    "id": "cenegenics-sao-paulo",
+    "name": "Cenegenics Brazil",
+    "location": "São Paulo, Brazil",
+    "lat": -23.582,
+    "lng": -46.675,
+    "type": "Longevity practice",
+    "focus": "Preventive and personalized longevity medicine.",
+    "website": "https://cenegenicsbrazil.com/sobre/"
+  },
+  {
+    "id": "cenegenics-lisbon",
+    "name": "Cenegenics Portugal",
+    "location": "Lisbon, Portugal",
+    "lat": 38.735,
+    "lng": -9.152,
+    "type": "Longevity practice",
+    "focus": "Preventive and personalized longevity medicine.",
+    "website": "https://cenegenicsportugal.com/"
+  },
+  {
+    "id": "cenegenics-doha",
+    "name": "Cenegenics at Aman Clinics",
+    "location": "Doha, Qatar",
+    "lat": 25.285,
+    "lng": 51.528,
+    "type": "Longevity practice",
+    "focus": "Functional health, preventive assessments, and longevity care.",
+    "website": "https://cenegenics.com/amanclinicsqatar/"
+  },
+  {
+    "id": "clinique-la-prairie-montreux",
+    "name": "Clinique La Prairie — Montreux",
+    "location": "Clarens, Switzerland",
+    "lat": 46.446,
+    "lng": 6.889,
+    "type": "Longevity practice",
+    "focus": "Medical longevity assessments and prevention programs.",
+    "website": "https://cliniquelaprairie.com/contact/montreux/"
+  },
+  {
+    "id": "clinique-la-prairie-anji",
+    "name": "Clinique La Prairie — Anji",
+    "location": "Anji, China",
+    "lat": 30.67,
+    "lng": 119.68,
+    "type": "Longevity practice",
+    "focus": "Medical health resort focused on longevity and prevention.",
+    "website": "https://cliniquelaprairie.com/contact/china-anji/"
+  },
+  {
+    "id": "clinique-la-prairie-phuket",
+    "name": "Clinique La Prairie — Phuket",
+    "location": "Thalang, Thailand",
+    "lat": 8.039,
+    "lng": 98.342,
+    "type": "Longevity practice",
+    "focus": "Medical longevity programs at Tri Vananda.",
+    "website": "https://cliniquelaprairie.com/contact/thailand-phuket/"
+  },
+  {
+    "id": "clinique-la-prairie-beijing",
+    "name": "Longevity Hub by Clinique La Prairie — Beijing",
+    "location": "Beijing, China",
+    "lat": 39.909,
+    "lng": 116.484,
+    "type": "Longevity practice",
+    "focus": "Longevity assessments and personalized wellness programs.",
+    "website": "https://longevity-hub.cliniquelaprairie.com/beijing/"
+  },
+  {
+    "id": "clinique-la-prairie-doha",
+    "name": "Longevity Hub by Clinique La Prairie — Doha",
+    "location": "Doha, Qatar",
+    "lat": 25.372,
+    "lng": 51.541,
+    "type": "Longevity practice",
+    "focus": "Longevity assessments and personalized wellness programs.",
+    "website": "https://longevity-hub.cliniquelaprairie.com/doha/"
+  },
+  {
+    "id": "clinique-la-prairie-dubai",
+    "name": "Longevity Hub by Clinique La Prairie — Dubai",
+    "location": "Dubai, United Arab Emirates",
+    "lat": 25.227,
+    "lng": 55.286,
+    "type": "Longevity practice",
+    "focus": "Longevity assessments and personalized wellness programs.",
+    "website": "https://longevity-hub.cliniquelaprairie.com/dubai/"
+  },
+  {
+    "id": "clinique-la-prairie-madrid",
+    "name": "Longevity Hub by Clinique La Prairie — Madrid",
+    "location": "Madrid, Spain",
+    "lat": 40.428,
+    "lng": -3.69,
+    "type": "Longevity practice",
+    "focus": "Longevity assessments and personalized wellness programs.",
+    "website": "https://longevity-hub.cliniquelaprairie.com/madrid/"
+  },
+  {
+    "id": "lanserhof-lans",
+    "name": "Lanserhof Lans",
+    "location": "Lans, Austria",
+    "lat": 47.241,
+    "lng": 11.43,
+    "type": "Longevity practice",
+    "focus": "Medical longevity programs and preventive diagnostics.",
+    "website": "https://lanserhof.com/en/lanserhof-lans"
+  },
+  {
+    "id": "lanserhof-tegernsee",
+    "name": "Lanserhof Tegernsee",
+    "location": "Waakirchen, Germany",
+    "lat": 47.775,
+    "lng": 11.713,
+    "type": "Longevity practice",
+    "focus": "Medical longevity programs and preventive diagnostics.",
+    "website": "https://lanserhof.com/en/lanserhof-tegernsee"
+  },
+  {
+    "id": "lanserhof-sylt",
+    "name": "Lanserhof Sylt",
+    "location": "List auf Sylt, Germany",
+    "lat": 55.018,
+    "lng": 8.421,
+    "type": "Longevity practice",
+    "focus": "Medical longevity programs and preventive diagnostics.",
+    "website": "https://lanserhof.com/en/lanserhof-sylt"
+  },
+  {
+    "id": "buchinger-lake-constance",
+    "name": "Buchinger Clinic — Lake Constance",
+    "location": "Überlingen, Germany",
+    "lat": 47.778,
+    "lng": 9.173,
+    "type": "Longevity practice",
+    "focus": "Physician-supervised fasting and longevity medicine.",
+    "website": "https://www.buchinger.com/clinics/lake-constance"
+  },
+  {
+    "id": "buchinger-marbella",
+    "name": "Buchinger Clinic — Marbella",
+    "location": "Marbella, Spain",
+    "lat": 36.517,
+    "lng": -4.901,
+    "type": "Longevity practice",
+    "focus": "Physician-supervised fasting and longevity medicine.",
+    "website": "https://www.buchinger.com/clinics/marbella"
+  },
+  {
+    "id": "sha-spain",
+    "name": "SHA Wellness — Spain",
+    "location": "L'Albir, Spain",
+    "lat": 38.562,
+    "lng": -0.076,
+    "type": "Longevity practice",
+    "focus": "Medical and preventive programs focused on healthy longevity.",
+    "website": "https://shawellness.com/en/sha/locations/sha-spain/"
+  },
+  {
+    "id": "sha-mexico",
+    "name": "SHA Wellness — Mexico",
+    "location": "Costa Mujeres, Mexico",
+    "lat": 21.252,
+    "lng": -86.812,
+    "type": "Longevity practice",
+    "focus": "Medical and preventive programs focused on healthy longevity.",
+    "website": "https://shawellness.com/en/sha/locations/sha-mexico/"
+  },
+  {
+    "id": "hum2n-chelsea",
+    "name": "HUM2N Chelsea",
+    "location": "London, United Kingdom",
+    "lat": 51.493,
+    "lng": -0.166,
+    "type": "Longevity practice",
+    "focus": "Physician-led preventive health and longevity care.",
+    "website": "https://www.hum2n.com/longevity"
+  },
+  {
+    "id": "hum2n-six-senses",
+    "name": "HUM2N at Six Senses London",
+    "location": "London, United Kingdom",
+    "lat": 51.514,
+    "lng": -0.188,
+    "type": "Longevity practice",
+    "focus": "Physician-led precision medicine and ongoing longevity care.",
+    "website": "https://www.hum2n.com/six-senses"
+  },
+  {
+    "id": "chi-longevity-singapore",
+    "name": "Chi Longevity — Four Seasons",
+    "location": "Singapore",
+    "lat": 1.304,
+    "lng": 103.829,
+    "type": "Longevity practice",
+    "focus": "Preventive longevity medicine and risk assessment.",
+    "website": "https://chilongevity.com/contact/"
+  },
+  {
+    "id": "alexandra-hospital-longevity",
+    "name": "Alexandra Hospital Healthy Longevity Clinic",
+    "location": "Singapore",
+    "lat": 1.287,
+    "lng": 103.801,
+    "type": "Longevity practice",
+    "focus": "Preventive healthspan care offered through the HEAL research study.",
+    "website": "https://www.ah.com.sg/our-services/well-programme/healthy-longevity-clinic"
+  },
+  {
+    "id": "tlc-delhi",
+    "name": "The Longevity Centre — Delhi",
+    "location": "New Delhi, India",
+    "lat": 28.548,
+    "lng": 77.237,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/delhi"
+  },
+  {
+    "id": "tlc-gurgaon",
+    "name": "The Longevity Centre — Gurgaon",
+    "location": "Gurugram, India",
+    "lat": 28.41,
+    "lng": 77.043,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/gurgaon"
+  },
+  {
+    "id": "tlc-mumbai",
+    "name": "The Longevity Centre — Mumbai",
+    "location": "Mumbai, India",
+    "lat": 19.066,
+    "lng": 72.834,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/mumbai"
+  },
+  {
+    "id": "tlc-pune",
+    "name": "The Longevity Centre — Pune",
+    "location": "Pune, India",
+    "lat": 18.518,
+    "lng": 73.939,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/pune"
+  },
+  {
+    "id": "tlc-nagpur",
+    "name": "The Longevity Centre — Nagpur",
+    "location": "Nagpur, India",
+    "lat": 21.139,
+    "lng": 79.067,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/nagpur"
+  },
+  {
+    "id": "tlc-bangalore",
+    "name": "The Longevity Centre — Bangalore",
+    "location": "Bengaluru, India",
+    "lat": 12.999,
+    "lng": 77.577,
+    "type": "Longevity practice",
+    "focus": "Preventive screening and longevity consultations.",
+    "website": "https://thelongevitycentre.co/centres/bangalore"
+  },
+  {
+    "id": "meridian-medical",
+    "name": "Meridian Medical Clinic",
+    "location": "North Sydney, Australia",
+    "lat": -33.833,
+    "lng": 151.205,
+    "type": "Longevity practice",
+    "focus": "Metabolic screening and preventive longevity care.",
+    "website": "https://www.meridianmedical.com.au/longevity"
+  },
+  {
+    "id": "connect-health-vancouver",
+    "name": "Connect Health",
+    "location": "Vancouver, Canada",
+    "lat": 49.258,
+    "lng": -123.167,
+    "type": "Longevity practice",
+    "focus": "Clinical assessments and personalized longevity programs.",
+    "website": "https://www.connecthealthcare.ca/longevity-programs"
+  },
+  {
+    "id": "ochanomizu-longevity",
+    "name": "Ochanomizu Health and Longevity Clinic",
+    "location": "Tokyo, Japan",
+    "lat": 35.699,
+    "lng": 139.763,
+    "type": "Longevity practice",
+    "focus": "Physician-led outpatient care focused on cognitive aging and brain health.",
+    "website": "https://ohlclinic.jp/index_en.html"
+  },
+  {
+    "id": "vitallife-bangkok",
+    "name": "VitalLife Scientific Wellness Center",
+    "location": "Bangkok, Thailand",
+    "lat": 13.746,
+    "lng": 100.553,
+    "type": "Longevity practice",
+    "focus": "Hospital-based preventive screenings and healthy aging programs.",
+    "website": "https://www.bumrungrad.com/en/centers/vitallife-scientific-wellness-center-bangkok-thailand"
+  },
+  {
+    "id": "sheba-longevity",
+    "name": "Sheba Longevity Center",
+    "location": "Ramat Gan, Israel",
+    "lat": 32.046,
+    "lng": 34.845,
+    "type": "Longevity practice",
+    "focus": "Hospital-based individualized longevity medicine and early risk assessment.",
+    "website": "https://longevity.sheba.co.il/en"
+  },
+  {
+    "id": "northwestern-human-longevity",
+    "name": "Northwestern Medicine Human Longevity Clinic",
+    "location": "Chicago, IL",
+    "lat": 41.894,
+    "lng": -87.622,
+    "type": "Longevity practice",
+    "focus": "Physician-led assessment of aging and personalized preventive care.",
+    "website": "https://longevity.nm.org/"
+  },
+  {
+    "id": "clsa-vancouver",
+    "name": "Canadian Longitudinal Study on Aging — Vancouver",
+    "location": "Vancouver, BC, Canada",
+    "lat": 49.264,
+    "lng": -123.245,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/vancouver-data-collection-site/",
+    "address": "2215 Wesbrook Mall, Room 1250"
+  },
+  {
+    "id": "clsa-victoria",
+    "name": "Canadian Longitudinal Study on Aging — Victoria",
+    "location": "Victoria, BC, Canada",
+    "lat": 48.442,
+    "lng": -123.377,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/victoria-data-collection-site/",
+    "address": "63 Gorge Road East"
+  },
+  {
+    "id": "clsa-surrey",
+    "name": "Canadian Longitudinal Study on Aging — Surrey",
+    "location": "Surrey, BC, Canada",
+    "lat": 49.187,
+    "lng": -122.849,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/surrey-data-collection-site/",
+    "address": "13450 102nd Ave, Suite 250"
+  },
+  {
+    "id": "clsa-calgary",
+    "name": "Canadian Longitudinal Study on Aging — Calgary",
+    "location": "Calgary, AB, Canada",
+    "lat": 51.066,
+    "lng": -114.134,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/calgary-data-collection-site/",
+    "address": "3280 Hospital Drive NW"
+  },
+  {
+    "id": "clsa-winnipeg",
+    "name": "Canadian Longitudinal Study on Aging — Winnipeg",
+    "location": "Winnipeg, MB, Canada",
+    "lat": 49.878,
+    "lng": -97.231,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/winnipeg-data-collection-site/",
+    "address": "2109 Portage Avenue"
+  },
+  {
+    "id": "clsa-hamilton",
+    "name": "Canadian Longitudinal Study on Aging — Hamilton",
+    "location": "Hamilton, ON, Canada",
+    "lat": 43.257,
+    "lng": -79.899,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/hamilton-data-collection-site/",
+    "address": "175 Longwood Road South, Suite 107"
+  },
+  {
+    "id": "clsa-montreal",
+    "name": "Canadian Longitudinal Study on Aging — Montréal",
+    "location": "Montréal, QC, Canada",
+    "lat": 45.494,
+    "lng": -73.577,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/montreal-data-collection-site/",
+    "address": "2155 Guy Street, Room 431"
+  },
+  {
+    "id": "clsa-ottawa",
+    "name": "Canadian Longitudinal Study on Aging — Ottawa",
+    "location": "Ottawa, ON, Canada",
+    "lat": 45.433,
+    "lng": -75.693,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/ottawa-data-collection-site/",
+    "address": "75 Bruyère Street, Room 228Y"
+  },
+  {
+    "id": "clsa-sherbrooke",
+    "name": "Canadian Longitudinal Study on Aging — Sherbrooke",
+    "location": "Sherbrooke, QC, Canada",
+    "lat": 45.39,
+    "lng": -71.905,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/sherbrooke-data-collection-site/",
+    "address": "1036 Rue Belvédère Sud"
+  },
+  {
+    "id": "clsa-halifax",
+    "name": "Canadian Longitudinal Study on Aging — Halifax",
+    "location": "Halifax, NS, Canada",
+    "lat": 44.642,
+    "lng": -63.573,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/halifax-data-collection-site/",
+    "address": "5247 Morris Street"
+  },
+  {
+    "id": "clsa-st-johns",
+    "name": "Canadian Longitudinal Study on Aging — St. John’s",
+    "location": "St. John’s, NL, Canada",
+    "lat": 47.574,
+    "lng": -52.741,
+    "type": "Research site",
+    "focus": "Longitudinal data collection on health, function, and aging in adults across Canada.",
+    "website": "https://www.clsa-elcv.ca/our-locations/st-johns-data-collection-site/",
+    "address": "300 Prince Phillip Drive, Room 429"
+  },
+  {
+    "id": "ilc-uk",
+    "name": "International Longevity Centre UK",
+    "location": "London, United Kingdom",
+    "lat": 51.487,
+    "lng": -0.117,
+    "type": "Policy institute",
+    "focus": "Research and policy on how longer lives affect health, work, and society.",
+    "website": "https://ilcuk.org.uk/contact/",
+    "address": "The Foundry, 17 Oval Way"
+  },
+  {
+    "id": "ilc-brazil",
+    "name": "International Longevity Centre Brazil",
+    "location": "Rio de Janeiro, Brazil",
+    "lat": -22.907,
+    "lng": -43.178,
+    "type": "Policy institute",
+    "focus": "Population aging, age-friendly communities, and research-informed public policy.",
+    "website": "https://ilcbrazil.org.br/"
+  },
+  {
+    "id": "ilc-india",
+    "name": "International Longevity Centre India",
+    "location": "Pune, India",
+    "lat": 18.546,
+    "lng": 73.785,
+    "type": "Policy institute",
+    "focus": "Healthy aging, gerontology research, and community programmes for older adults.",
+    "website": "https://www.ilc-alliance.org/members/ilc-india/",
+    "address": "CASP Bhavan, Pashan Baner Link Road"
+  },
+  {
+    "id": "ilc-south-africa-uct",
+    "name": "International Longevity Centre South Africa — University of Cape Town",
+    "location": "Cape Town, South Africa",
+    "lat": -33.942,
+    "lng": 18.462,
+    "type": "Policy institute",
+    "focus": "Research, education, and policy on population aging in South Africa.",
+    "website": "https://ilcsa.org/contact-us/",
+    "address": "Groote Schuur Hospital, Old Main Building"
+  },
+  {
+    "id": "ilc-south-africa-nwu",
+    "name": "International Longevity Centre South Africa — North-West University",
+    "location": "Vanderbijlpark, South Africa",
+    "lat": -26.706,
+    "lng": 27.862,
+    "type": "Policy institute",
+    "focus": "Socio-gerontology and generational dynamics in Africa.",
+    "website": "https://ilcsa.org/contact-us/",
+    "address": "North-West University, Vanderbijlpark Campus, Building 22"
+  },
+  {
+    "id": "ilc-uganda",
+    "name": "Center for Aging in Uganda — Kisoro Elders Project",
+    "location": "Kisoro, Uganda",
+    "lat": -1.281,
+    "lng": 29.685,
+    "type": "Community health program",
+    "focus": "Community health worker training and support for older adults in Kisoro District.",
+    "website": "https://www.ilc-alliance.org/members/ilc-uganda/"
+  },
+  {
+    "id": "ut-austin-caps",
+    "name": "UT Austin Center on Aging and Population Sciences",
+    "location": "Austin, TX",
+    "lat": 30.287,
+    "lng": -97.737,
+    "type": "Research center",
+    "focus": "Population science on disparities, health, and aging over the life course.",
+    "website": "https://liberalarts.utexas.edu/caps/"
+  },
+  {
+    "id": "boston-university-sharp",
+    "name": "Boston University Healthy Cognitive Aging Research Program",
+    "location": "Boston, MA",
+    "lat": 42.35,
+    "lng": -71.105,
+    "type": "Research center",
+    "focus": "Population research on cognitive aging and related social and health factors.",
+    "website": "https://sites.bu.edu/busharp/"
+  },
+  {
+    "id": "bgsu-aging-families",
+    "name": "Bowling Green State University Center for Aging Families",
+    "location": "Bowling Green, OH",
+    "lat": 41.377,
+    "lng": -83.639,
+    "type": "Research center",
+    "focus": "Population research on aging families and intergenerational relationships.",
+    "website": "https://www.bgsu.edu/center-for-aging-families/"
+  },
+  {
+    "id": "uw-madison-cdha",
+    "name": "UW–Madison Center for Demography of Health and Aging",
+    "location": "Madison, WI",
+    "lat": 43.075,
+    "lng": -89.402,
+    "type": "Research center",
+    "focus": "Demography of aging, health, and mortality.",
+    "website": "https://cdha.wisc.edu/"
+  },
+  {
+    "id": "uchicago-chablis",
+    "name": "University of Chicago Center for Healthy Aging Behaviors and Longitudinal Investigations",
+    "location": "Chicago, IL",
+    "lat": 41.789,
+    "lng": -87.6,
+    "type": "Research center",
+    "focus": "Longitudinal studies of health behavior and the social and economic determinants of healthy aging.",
+    "website": "https://www.chablis.bsd.uchicago.edu/"
+  },
+  {
+    "id": "umd-sunshine",
+    "name": "University of Maryland Center for SUNSHINE",
+    "location": "College Park, MD",
+    "lat": 38.994,
+    "lng": -76.945,
+    "type": "Research center",
+    "focus": "Population research on integrated care, health, and the economics of aging.",
+    "website": "https://sph.umd.edu/research-impact/research-centers/center-sunshine"
+  },
+  {
+    "id": "umich-capra",
+    "name": "University of Michigan Center to Accelerate Population Research in Alzheimer’s",
+    "location": "Ann Arbor, MI",
+    "lat": 42.28,
+    "lng": -83.733,
+    "type": "Research center",
+    "focus": "Population research on dementia risk, progression, and care.",
+    "website": "https://capra.med.umich.edu/"
+  },
+  {
+    "id": "umich-micda",
+    "name": "Michigan Center on the Demography of Aging",
+    "location": "Ann Arbor, MI",
+    "lat": 42.276,
+    "lng": -83.742,
+    "type": "Research center",
+    "focus": "Population research on aging, disability, and inequality across the life course.",
+    "website": "https://micda.isr.umich.edu/"
+  },
+  {
+    "id": "nber-aging",
+    "name": "NBER Center for Aging and Health Research",
+    "location": "Cambridge, MA",
+    "lat": 42.375,
+    "lng": -71.118,
+    "type": "Research center",
+    "focus": "Economic research on aging, health, work, and retirement.",
+    "website": "https://www.nber.org/programs-projects/projects-and-centers/center-aging-and-health-research"
+  },
+  {
+    "id": "ut-health-capas",
+    "name": "UT Health San Antonio Center for Population Aging and Social Studies",
+    "location": "San Antonio, TX",
+    "lat": 29.507,
+    "lng": -98.575,
+    "type": "Research center",
+    "focus": "Population and social science research on aging and dementia.",
+    "website": "https://capas.uthscsa.edu/about/"
+  },
+  {
+    "id": "berkeley-ceda",
+    "name": "UC Berkeley Center on the Economics and Demography of Aging",
+    "location": "Berkeley, CA",
+    "lat": 37.872,
+    "lng": -122.259,
+    "type": "Research center",
+    "focus": "Economic and demographic research on aging populations.",
+    "website": "https://populationsciences.berkeley.edu/ceda/"
+  },
+  {
+    "id": "pepper-boston",
+    "name": "Boston Pepper Center",
+    "location": "Boston, MA",
+    "lat": 42.336,
+    "lng": -71.107,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://pepper.bwh.harvard.edu/"
+  },
+  {
+    "id": "pepper-ucsf",
+    "name": "UCSF Pepper Center",
+    "location": "San Francisco, CA",
+    "lat": 37.764,
+    "lng": -122.459,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://peppercenter.ucsf.edu/"
+  },
+  {
+    "id": "pepper-uconn",
+    "name": "UConn Health Pepper Center",
+    "location": "Farmington, CT",
+    "lat": 41.734,
+    "lng": -72.789,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://health.uconn.edu/pepper-center/"
+  },
+  {
+    "id": "pepper-duke",
+    "name": "Duke Pepper Center",
+    "location": "Durham, NC",
+    "lat": 36.006,
+    "lng": -78.938,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://agingcenter.duke.edu/pepper"
+  },
+  {
+    "id": "pepper-uf",
+    "name": "University of Florida Pepper Center",
+    "location": "Gainesville, FL",
+    "lat": 29.641,
+    "lng": -82.342,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://pepper.center.ufl.edu/"
+  },
+  {
+    "id": "pepper-jhu",
+    "name": "Johns Hopkins Pepper Center",
+    "location": "Baltimore, MD",
+    "lat": 39.298,
+    "lng": -76.592,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://peppercenter.jhu.edu/"
+  },
+  {
+    "id": "pepper-cedars",
+    "name": "Los Angeles Pepper Center at Cedars-Sinai",
+    "location": "Los Angeles, CA",
+    "lat": 34.075,
+    "lng": -118.381,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://www.cedars-sinai.edu/health-sciences-university/research/departments-institutes/medicine/la-pepper-center.html"
+  },
+  {
+    "id": "pepper-umd",
+    "name": "University of Maryland Pepper Center",
+    "location": "Baltimore, MD",
+    "lat": 39.288,
+    "lng": -76.624,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://www.medschool.umaryland.edu/peppercenter/"
+  },
+  {
+    "id": "pepper-umich",
+    "name": "University of Michigan Pepper Center",
+    "location": "Ann Arbor, MI",
+    "lat": 42.285,
+    "lng": -83.728,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://medschool.umich.edu/departments/internal-medicine/divisions/geriatric-palliative-medicine/geriatric-medicine/research/claude-d-pepper-older-americans-independence-center"
+  },
+  {
+    "id": "pepper-pitt",
+    "name": "University of Pittsburgh Pepper Center",
+    "location": "Pittsburgh, PA",
+    "lat": 40.443,
+    "lng": -79.959,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://www.pepper.pitt.edu/"
+  },
+  {
+    "id": "pepper-sinai",
+    "name": "Mount Sinai Pepper Center",
+    "location": "New York, NY",
+    "lat": 40.79,
+    "lng": -73.953,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://icahn.mssm.edu/research/oaic"
+  },
+  {
+    "id": "pepper-utmb",
+    "name": "UTMB Pepper Center for Aging Research",
+    "location": "Galveston, TX",
+    "lat": 29.311,
+    "lng": -94.776,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://www.utmb.edu/scoa/pepper-center/newhome"
+  },
+  {
+    "id": "pepper-northwestern",
+    "name": "Northwestern University Pepper Center",
+    "location": "Chicago, IL",
+    "lat": 41.895,
+    "lng": -87.62,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://www.feinberg.northwestern.edu/sites/cahra/pepper-center/"
+  },
+  {
+    "id": "pepper-san-antonio",
+    "name": "San Antonio Pepper Center",
+    "location": "San Antonio, TX",
+    "lat": 29.507,
+    "lng": -98.576,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://sapepper.barshop.uthscsa.edu/"
+  },
+  {
+    "id": "pepper-wake",
+    "name": "Wake Forest Pepper Center",
+    "location": "Winston-Salem, NC",
+    "lat": 36.09,
+    "lng": -80.27,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://school.wakehealth.edu/research/institutes-and-centers/sticht-center/claude-pepper-center"
+  },
+  {
+    "id": "pepper-yale",
+    "name": "Yale Pepper Center",
+    "location": "New Haven, CT",
+    "lat": 41.304,
+    "lng": -72.936,
+    "type": "Research center",
+    "focus": "NIA-supported research on preserving or restoring function and independence in older adults.",
+    "website": "https://medicine.yale.edu/internal-medicine/geriatrics/peppercenter/"
   }
 ]
