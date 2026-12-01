@@ -7,7 +7,6 @@
   --paper: #F6F5F0;
   --sage: #93C193;
   --panel-ink: #212E21;
-  --amber: #C87620;
   --rule: #597659;
   color: var(--ink);
   background: var(--paper);
@@ -51,7 +50,7 @@ h1 {
 }
 
 .map-stage { position: relative; overflow: hidden; min-height: 0; contain: size; }
-#globe, #site-connector { position: absolute; inset: 0; }
+#globe { position: absolute; inset: 0; }
 #globe canvas { display: block; }
 #globe .float-tooltip-kap {
   color: var(--paper);
@@ -66,59 +65,37 @@ h1 {
   left: 50%;
   width: var(--globe-diameter);
   aspect-ratio: 1;
-  border: 1px solid var(--sage);
+  border: 1px solid #BC9A6C;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   pointer-events: none;
 }
 
-#site-connector {
-  --elbow-x: clamp(62%, calc(var(--site-x) + 1.5rem), calc(100% - 1rem));
-  --panel-y: 50%;
-  pointer-events: none;
-  color: var(--amber);
-}
-
-.connector-start, .connector-end, #site-connector::before { position: absolute; }
-.connector-start, .connector-end { border-top: 1px dashed; }
-
-.connector-start {
-  top: var(--site-y);
-  left: var(--site-x);
-  right: calc(100% - var(--elbow-x));
-}
-
-#site-connector::before {
-  content: '';
-  left: var(--elbow-x);
-  top: min(var(--site-y), var(--panel-y));
-  bottom: calc(100% - max(var(--site-y), var(--panel-y)));
-  border-left: 1px dashed;
-}
-
-.connector-end {
-  top: var(--panel-y);
-  left: var(--elbow-x);
-  right: 0;
-}
-
-.connector-end::after {
-  content: '';
+.map-controls {
   position: absolute;
-  top: -5px;
-  right: 0;
-  border-block: 4px solid transparent;
-  border-left: 9px solid;
+  inset: 1rem clamp(1rem, 2.25vw, 2.5rem) auto;
+  pointer-events: none;
 }
+
+#rotation-toggle {
+  min-height: 2.75rem;
+  min-width: 8rem;
+  padding: 0.5rem 0.875rem;
+  border: 0;
+  background: var(--sage);
+  color: var(--panel-ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 650;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+#rotation-toggle:hover { background: #BBE7BA; }
 
 #map-status {
-  position: absolute;
-  top: 1rem;
-  left: 1rem;
-  right: 1rem;
-  margin: 0;
+  margin: 0.5rem 0 0;
   color: #65635B;
-  pointer-events: none;
 }
 
 .map-footer {
@@ -184,5 +161,4 @@ select {
 @media (max-width: 720px) {
   .layout { grid-template-columns: minmax(0, 1fr); }
   .map { height: 55svh; min-height: 19rem; }
-  #site-connector { display: none; }
 }
