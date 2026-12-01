@@ -24,7 +24,10 @@
     </section>
     <aside aria-label="Research sites">
       <section id="site-details" aria-live="polite">
-        <h2 id="site-name"></h2>
+        <div class="site-heading">
+          <h2 id="site-name"></h2>
+          <select id="site-picker" aria-label="Choose a North Carolina site"></select>
+        </div>
         <p id="site-location"></p>
         <dl>
           <div><dt>Research focus</dt><dd id="site-focus"></dd></div>
@@ -32,8 +35,6 @@
           <div><dt>Website</dt><dd><a id="site-website" target="_blank" rel="noopener noreferrer"></a></dd></div>
         </dl>
       </section>
-      <label for="site-picker">North Carolina sites</label>
-      <select id="site-picker"></select>
     </aside>
   </main>
   <script type="module" src="/src.js"></script>

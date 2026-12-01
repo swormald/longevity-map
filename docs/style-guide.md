@@ -7,7 +7,7 @@ Longevity Map uses modernist editorial design for an interactive atlas. Oversize
 - Use Archivo Variable throughout. Preserve site names’ capitalization. Balance multi-line site headings and allow unusually long words and links to wrap.
 - Set body copy at `1rem` with `1.5` line height. Use `0.875rem` for labels, map instructions, and attribution. Reserve uppercase for field labels. Cap specification text at `36ch` and map instructions at `65ch`.
 - Use a shared horizontal gutter of `clamp(1rem, 2.4vw, 2rem)` for the map controls, map footer, and details panel. Use `0.5rem`, `1rem`, `1.5rem`, and `2rem` for recurring gaps and insets. Separate specification groups with thin rules.
-- Give the globe roughly three quarters of the desktop layout, with the details panel filling the other column from top to bottom. Place the repository link at the upper left of the map. At `720px` and below, stack the sage details panel beneath the map. The site picker remains keyboard accessible in both layouts.
+- Give the globe roughly three quarters of the desktop layout, with the details panel filling the other column from top to bottom. Place the repository link at the upper left of the map. At `720px` and below, stack the sage details panel beneath the map. Use the selected site name as the dropdown label, with a small chevron and a visible keyboard focus ring.
 
 The spacing and reading-width rules draw on published grid and typography guidance. [IBM Carbon 2x Grid](https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/guidelines) · [USWDS Typography](https://designsystem.digital.gov/components/typography/)
 
@@ -15,7 +15,7 @@ The spacing and reading-width rules draw on published grid and typography guidan
 
 | Core color | Hex | Use |
 | --- | --- | --- |
-| Sage green | `#93C193` | Details panel, play/pause control, and landing-page link background |
+| Sage green | `#93C193` | Details panel and landing-page link background |
 | Warm off-white | `#F6F5F0` | Map backdrop, ocean, and static landing-page background |
 | Amber | `#C87620` | Landing-page focus ring |
 | Dark brown | `#453724` | Primary text and translucent shadows |
@@ -39,4 +39,4 @@ Each row runs from lightest to darkest.
 - Fill land with dark green (`#3D523D`). Use translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
 - Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name. Show an off-white ring on hover.
 - Set headings and specifications in `#212E21` on sage and map instructions in `#65635B` on off-white. Keep links underlined. Show keyboard focus with a dark amber outline and an off-white gap so it reads on both surfaces.
-- Rotate slowly by default when reduced motion is off. Use the sage play/pause button at the upper right of the map. Selecting a site or enabling reduced motion pauses rotation. The site picker moves the globe in 650 ms, or instantly when reduced motion is preferred. [W3C Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)
+- Rotate slowly by default when reduced motion is off. Use unboxed dark green symbols for the repository link and play/pause control at opposite top corners of the map. Selecting a site or enabling reduced motion pauses rotation. The site picker moves the globe in 650 ms, or instantly when reduced motion is preferred. [W3C Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)
