@@ -11,23 +11,15 @@
     <section class="map" aria-label="Interactive world globe">
       <div class="map-stage">
         <div id="globe"></div>
+        <div class="map-loader" role="status" aria-label="Loading globe">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </div>
       </div>
       <div class="map-controls">
         <a class="repo-link" href="https://github.com/swormald/longevity-map" aria-label="Back to the GitHub repository">&lt;&lt;</a>
         <button id="rotation-toggle" type="button" aria-label="Play rotation" hidden></button>
         <p id="map-status" role="status" hidden></p>
       </div>
-      <footer class="map-footer">
-        <p>Drag to rotate. Scroll or pinch to zoom. Site locations are approximate.</p>
-        <span>
-          <a href="https://www.naturalearthdata.com/">Natural Earth</a>
-          <span id="road-attribution" hidden>
-            · <a href="https://openfreemap.org/">OpenFreeMap</a>
-            · © <a href="https://openmaptiles.org/">OpenMapTiles</a>
-            · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
-          </span>
-        </span>
-      </footer>
     </section>
     <aside aria-label="Research sites">
       <section id="site-details" aria-live="polite">
@@ -42,6 +34,14 @@
           <div><dt>Website</dt><dd><a id="site-website" target="_blank" rel="noopener noreferrer"></a></dd></div>
         </dl>
       </section>
+      <footer class="map-credits" aria-label="Map data credits">
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>
+        <span id="road-attribution" hidden>
+          · <a href="https://openfreemap.org/">OpenFreeMap</a>
+          · <a href="https://openmaptiles.org/">©&nbsp;OpenMapTiles</a>
+          · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+        </span>
+      </footer>
     </aside>
   </main>
   <script type="module" src="/src.js"></script>

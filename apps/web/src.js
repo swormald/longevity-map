@@ -15,6 +15,7 @@ const markers = new Map();
 
 const container = document.querySelector('#globe');
 const stage = container.parentElement;
+const loader = stage.querySelector('.map-loader');
 const rotationToggle = document.querySelector('#rotation-toggle');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const status = document.querySelector('#map-status');
@@ -29,11 +30,23 @@ const details = {
 
 let globe;
 let selectedSite;
+let rotationEnabled = !reducedMotion.matches;
+let rotationTimer;
 
 function setRotation(rotating) {
   globe.controls().autoRotate = rotating;
   rotationToggle.setAttribute('aria-label', rotating ? 'Pause rotation' : 'Play rotation');
   rotationToggle.toggleAttribute('data-playing', rotating);
+}
+
+function pauseRotation() {
+  clearTimeout(rotationTimer);
+  setRotation(false);
+}
+
+function resumeAfterIdle() {
+  clearTimeout(rotationTimer);
+  if (rotationEnabled) rotationTimer = setTimeout(() => setRotation(true), 30000);
 }
 
 function selectSite(site, moveCamera = false) {
@@ -52,7 +65,8 @@ function selectSite(site, moveCamera = false) {
   }
 
   if (globe) {
-    setRotation(false);
+    pauseRotation();
+    resumeAfterIdle();
     if (moveCamera) {
       const altitude = Math.min(globe.pointOfView().altitude, 0.055);
       globe.pointOfView({ lat: site.lat, lng: site.lng, altitude }, reducedMotion.matches ? 0 : 650);
@@ -108,10 +122,15 @@ picker.addEventListener('change', () => {
   selectSite(sites.find(site => site.id === picker.value), true);
 });
 rotationToggle.addEventListener('click', () => {
-  setRotation(!globe.controls().autoRotate);
+  clearTimeout(rotationTimer);
+  rotationEnabled = !globe.controls().autoRotate;
+  setRotation(rotationEnabled);
 });
 reducedMotion.addEventListener('change', event => {
-  if (event.matches && globe) setRotation(false);
+  if (event.matches && globe) {
+    rotationEnabled = false;
+    pauseRotation();
+  }
 });
 selectSite(sites[0]);
 
@@ -147,7 +166,15 @@ async function initializeGlobe() {
     .enablePointerInteraction(false)
     .htmlElementsData(sites)
     .htmlAltitude(0.0003)
-    .htmlElement(createSiteMarker)
+    .htmlElement(datum => {
+      if (!datum.placeName) return createSiteMarker(datum);
+      const label = document.createElement('span');
+      label.className = 'place-label';
+      label.textContent = datum.placeName;
+      label.toggleAttribute('data-city', datum.isCity);
+      label.setAttribute('aria-hidden', 'true');
+      return label;
+    })
     .htmlTransitionDuration(0)
     .onZoom(view => {
       // Globe.gl scales wheel sensitivity down with altitude. Keep close zoom responsive.
@@ -163,7 +190,10 @@ async function initializeGlobe() {
       updateRoads(view, globe.camera());
     });
 
-  const updateRoads = createRoadOverlay(globe, visible => { roadAttribution.hidden = !visible; });
+  const updateRoads = createRoadOverlay(globe, (visible, places) => {
+    roadAttribution.hidden = !visible;
+    globe.htmlElementsData(sites.concat(places));
+  });
   const ocean = globe.globeMaterial();
   ocean.color.setScalar(0);
   ocean.specular.setScalar(0);
@@ -175,6 +205,8 @@ async function initializeGlobe() {
   const controls = globe.controls();
   controls.minDistance = globe.getGlobeRadius() * 1.0008;
   controls.autoRotateSpeed = 0.55;
+  controls.addEventListener('start', pauseRotation);
+  controls.addEventListener('end', resumeAfterIdle);
   const camera = globe.camera();
   camera.near = 0.025;
   const defaultHalfFov = camera.fov * Math.PI / 360;
@@ -191,8 +223,13 @@ async function initializeGlobe() {
   };
   globe.pointOfView({ lat: 27, lng: -77, altitude: 1.75 });
   new ResizeObserver(resize).observe(container);
-  setRotation(!reducedMotion.matches);
-  rotationToggle.hidden = false;
+  // Let the renderer paint the land and ocean before revealing the globe and halo.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    stage.dataset.ready = '';
+    loader.hidden = true;
+    setRotation(rotationEnabled);
+    rotationToggle.hidden = false;
+  }));
 
   try {
     const response = await fetch(`${import.meta.env.BASE_URL}data/regions.json`);
@@ -210,6 +247,7 @@ initializeGlobe().catch(error => {
   globe = undefined;
   stage.style.removeProperty('--globe-diameter');
   rotationToggle.hidden = true;
+  loader.hidden = true;
   console.error(error);
   showStatus('The globe could not load. You can still explore sites in the details panel.');
 });

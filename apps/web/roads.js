@@ -38,13 +38,12 @@ async function fetchTile(template, { x, y, zoom }) {
   const url = template.replace('{z}', zoom).replace('{x}', x).replace('{y}', y);
   const response = await fetch(url, { signal: AbortSignal.timeout(8000) });
   if (!response.ok) throw new Error(`Road tile returned ${response.status}`);
-  const layer = new VectorTile(new PbfReader(await response.arrayBuffer())).layers.transportation;
-  if (!layer) return [];
+  const { transportation, place } = new VectorTile(new PbfReader(await response.arrayBuffer())).layers;
 
   const opacity = Math.min(0.76, 0.22 + Math.max(0, zoom - 7) * 0.08);
   const roads = [];
-  for (let index = 0; index < layer.length; index++) {
-    const feature = layer.feature(index);
+  for (let index = 0; index < (transportation?.length ?? 0); index++) {
+    const feature = transportation.feature(index);
     const roadClass = feature.properties.class;
     if (feature.type !== 2 || !roadClasses.has(roadClass)) continue;
     if (roadClass === 'primary' && zoom < 9) continue;
@@ -56,7 +55,35 @@ async function fetchTile(template, { x, y, zoom }) {
       if (coordinates.length > 1) roads.push({ coordinates, alpha });
     }
   }
-  return roads;
+  const places = [];
+  for (let index = 0; index < (place?.length ?? 0); index++) {
+    const feature = place.feature(index);
+    const placeClass = feature.properties.class;
+    const isCity = placeClass === 'city';
+    const isTown = placeClass === 'town';
+    const isLocal = placeClass === 'village' || placeClass === 'suburb';
+    const placeName = feature.properties['name:en'] || feature.properties.name;
+    if (feature.type !== 1 || !placeName || !(isCity || (zoom >= 9 && isTown) || (zoom >= 12 && isLocal))) continue;
+    const { geometry } = feature.toGeoJSON(x, y, zoom);
+    if (geometry.type !== 'Point') continue;
+    const [lng, lat] = geometry.coordinates;
+    places.push({ placeName, lat, lng, isCity, rank: isCity ? 0 : isTown ? 1 : 2 });
+  }
+  return { roads, places };
+}
+
+function selectPlaces(places, view) {
+  const longitudeScale = Math.cos(view.lat * Math.PI / 180);
+  const offset = (a, b) => Math.hypot(a.lat - b.lat, (((a.lng - b.lng + 540) % 360) - 180) * longitudeScale);
+  places.sort((a, b) => a.rank - b.rank || offset(a, view) - offset(b, view));
+
+  const selected = [];
+  for (const place of places) {
+    if (selected.some(existing => offset(existing, place) < view.altitude * 9)) continue;
+    selected.push(place);
+    if (selected.length === 24) break;
+  }
+  return selected;
 }
 
 export function createRoadOverlay(globe, setVisible) {
@@ -68,7 +95,7 @@ export function createRoadOverlay(globe, setVisible) {
   layer.visible = false;
   globe.scene().add(layer);
 
-  function render(roads) {
+  function render(roads, places = []) {
     const positions = [];
     const colors = [];
     for (const { coordinates, alpha } of roads) {
@@ -95,7 +122,7 @@ export function createRoadOverlay(globe, setVisible) {
     layer.geometry.dispose();
     layer.geometry = geometry;
     layer.visible = positions.length > 0;
-    setVisible(layer.visible);
+    setVisible(layer.visible || places.length > 0, places);
   }
 
   const cache = new Map();
@@ -135,7 +162,10 @@ export function createRoadOverlay(globe, setVisible) {
           }
           return cache.get(tileKey);
         }));
-        if (viewKey === key) render(results.flatMap(result => result.status === 'fulfilled' ? result.value : []));
+        if (viewKey === key) {
+          const loaded = results.flatMap(result => result.status === 'fulfilled' ? [result.value] : []);
+          render(loaded.flatMap(tile => tile.roads), selectPlaces(loaded.flatMap(tile => tile.places), view));
+        }
       } catch {
         if (viewKey === key) render([]);
       }
