@@ -26,6 +26,8 @@ const rotationToggle = document.querySelector('#rotation-toggle');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const status = document.querySelector('#map-status');
 const picker = document.querySelector('#site-picker');
+const panel = document.querySelector('.site-panel');
+const panelToggle = document.querySelector('.panel-toggle');
 const details = {
   name: document.querySelector('#site-name'),
   location: document.querySelector('#site-location'),
@@ -70,6 +72,7 @@ function selectSite(site, moveCamera = false) {
   details.website.href = site.website;
   details.website.textContent = new URL(site.website).hostname.replace(/^www\./, '');
   details.website.setAttribute('aria-label', `Visit ${site.name} website (opens in a new tab)`);
+  if (moveCamera) setPanelExpanded(true);
 
   for (const [id, marker] of markers) {
     marker.setAttribute('aria-pressed', String(id === site.id));
@@ -138,6 +141,14 @@ for (const site of sites) {
 picker.addEventListener('change', () => {
   selectSite(sites.find(site => site.id === picker.value), true);
 });
+
+function setPanelExpanded(expanded) {
+  panel.toggleAttribute('data-expanded', expanded);
+  panelToggle.setAttribute('aria-expanded', String(expanded));
+  panelToggle.setAttribute('aria-label', expanded ? 'Hide site details' : 'Show site details');
+}
+
+panelToggle.addEventListener('click', () => setPanelExpanded(!panel.hasAttribute('data-expanded')));
 rotationToggle.addEventListener('click', () => {
   setRotation(!globe.controls().autoRotate);
 });

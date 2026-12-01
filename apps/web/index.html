@@ -21,12 +21,13 @@
         <p id="map-status" role="status" hidden></p>
       </div>
     </section>
-    <aside aria-label="Research sites">
+    <aside class="site-panel" aria-label="Research sites">
+      <div class="site-heading">
+        <h2 id="site-name" aria-live="polite"></h2>
+        <button class="panel-toggle" type="button" aria-controls="site-details" aria-expanded="false" aria-label="Show site details"></button>
+        <select id="site-picker" aria-label="Choose a North Carolina site"></select>
+      </div>
       <section id="site-details" aria-live="polite">
-        <div class="site-heading">
-          <h2 id="site-name"></h2>
-          <select id="site-picker" aria-label="Choose a North Carolina site"></select>
-        </div>
         <p id="site-location"></p>
         <dl>
           <div><dt>Research focus</dt><dd id="site-focus"></dd></div>
@@ -39,7 +40,7 @@
         <span id="road-attribution" hidden>
           · <a href="https://openfreemap.org/">OpenFreeMap</a>
           · <a href="https://openmaptiles.org/">©&nbsp;OpenMapTiles</a>
-          · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+          · Data from <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
         </span>
       </footer>
     </aside>
