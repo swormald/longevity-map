@@ -5,6 +5,10 @@ import sites from './sites.json';
 import { createRoadOverlay, surfaceOverlayAltitude } from './roads.js';
 import './style.css';
 
+const minimumAltitude = 0.0008;
+const closeZoomAltitude = 0.02;
+const siteFocusAltitude = 0.008;
+
 const globeColors = {
   ocean: '#F6F5F0',
   land: '#3D523D',
@@ -30,26 +34,31 @@ const details = {
 
 let globe;
 let selectedSite;
-let rotationEnabled = !reducedMotion.matches;
-let rotationTimer;
 
 function setRotation(rotating) {
-  globe.controls().autoRotate = rotating;
+  const controls = globe.controls();
+  controls.autoRotate = rotating;
+  controls.enableDamping = !rotating;
   rotationToggle.setAttribute('aria-label', rotating ? 'Pause rotation' : 'Play rotation');
   rotationToggle.toggleAttribute('data-playing', rotating);
 }
 
 function pauseRotation() {
-  clearTimeout(rotationTimer);
-  setRotation(false);
+  if (globe.controls().autoRotate) setRotation(false);
 }
 
-function resumeAfterIdle() {
-  clearTimeout(rotationTimer);
-  if (rotationEnabled) rotationTimer = setTimeout(() => setRotation(true), 30000);
+function clearOrbitMomentum() {
+  const controls = globe.controls();
+  const position = globe.camera().position.clone();
+  controls.enableDamping = false;
+  controls.update();
+  globe.camera().position.copy(position);
+  controls.enableDamping = true;
+  controls.update();
 }
 
 function selectSite(site, moveCamera = false) {
+  const sameSite = selectedSite === site;
   selectedSite = site;
   picker.value = site.id;
   details.name.textContent = site.name;
@@ -66,9 +75,9 @@ function selectSite(site, moveCamera = false) {
 
   if (globe) {
     pauseRotation();
-    resumeAfterIdle();
     if (moveCamera) {
-      const altitude = Math.min(globe.pointOfView().altitude, 0.055);
+      clearOrbitMomentum();
+      const altitude = sameSite ? Math.min(globe.pointOfView().altitude, siteFocusAltitude) : siteFocusAltitude;
       globe.pointOfView({ lat: site.lat, lng: site.lng, altitude }, reducedMotion.matches ? 0 : 650);
     }
   }
@@ -122,15 +131,10 @@ picker.addEventListener('change', () => {
   selectSite(sites.find(site => site.id === picker.value), true);
 });
 rotationToggle.addEventListener('click', () => {
-  clearTimeout(rotationTimer);
-  rotationEnabled = !globe.controls().autoRotate;
-  setRotation(rotationEnabled);
+  setRotation(!globe.controls().autoRotate);
 });
 reducedMotion.addEventListener('change', event => {
-  if (event.matches && globe) {
-    rotationEnabled = false;
-    pauseRotation();
-  }
+  if (event.matches && globe) pauseRotation();
 });
 selectSite(sites[0]);
 
@@ -180,8 +184,10 @@ async function initializeGlobe() {
     })
     .htmlTransitionDuration(0)
     .onZoom(view => {
-      // Globe.gl scales wheel sensitivity down with altitude. Keep close zoom responsive.
-      controls.zoomSpeed = Math.max(0.85, controls.zoomSpeed);
+      // OrbitControls scales the distance to the center, so compensate for the surface radius.
+      const clearance = Math.max(0, view.altitude - surfaceOverlayAltitude);
+      controls.zoomSpeed = Math.min(1.7, 2.4 * clearance / (1 + view.altitude));
+      controls.zoomToCursor = view.altitude >= closeZoomAltitude;
       controls.autoRotateSpeed = 0.55 * Math.min(1, view.altitude / 0.2);
       map.toggleAttribute('data-close', view.altitude < 0.2);
       const shouldShowRegions = view.altitude < 0.9;
@@ -206,10 +212,24 @@ async function initializeGlobe() {
     if (object.material === ocean) object.scale.setScalar(0.9985);
   });
   const controls = globe.controls();
-  controls.minDistance = globe.getGlobeRadius() * 1.0008;
+  controls.minDistance = globe.getGlobeRadius() * (1 + minimumAltitude);
   controls.autoRotateSpeed = 0.55;
   controls.addEventListener('start', pauseRotation);
-  controls.addEventListener('end', resumeAfterIdle);
+  controls.domElement.addEventListener('wheel', event => {
+    const { altitude } = globe.pointOfView();
+    if (altitude >= closeZoomAltitude || !controls.enabled || !controls.enableZoom) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+
+    // Normalize wheel units and limit large trackpad or mouse deltas near the surface.
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? container.clientHeight : 1;
+    const delta = Math.max(-240, Math.min(240, event.deltaY * unit));
+    const clearance = altitude - surfaceOverlayAltitude;
+    const nextAltitude = surfaceOverlayAltitude + clearance * Math.exp(delta * 0.0013);
+    pauseRotation();
+    clearOrbitMomentum();
+    globe.pointOfView({ altitude: Math.max(minimumAltitude, nextAltitude) });
+  }, { capture: true, passive: false });
   const camera = globe.camera();
   camera.near = 0.025;
   const defaultHalfFov = camera.fov * Math.PI / 360;
@@ -230,7 +250,7 @@ async function initializeGlobe() {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     stage.dataset.ready = '';
     loader.hidden = true;
-    setRotation(rotationEnabled);
+    setRotation(!reducedMotion.matches);
     rotationToggle.hidden = false;
   }));
 
