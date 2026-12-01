@@ -8,8 +8,8 @@ import './style.css';
 const globeColors = {
   ocean: '#F6F5F0',
   land: '#3D523D',
-  countryBorder: 'rgba(147, 193, 147, 0.72)',
-  regionBorder: 'rgba(147, 193, 147, 0.50)',
+  countryBorder: 'rgba(187, 231, 186, 0.96)',
+  regionBorder: 'rgba(147, 193, 147, 0.90)',
 };
 const markers = new Map();
 
@@ -162,6 +162,8 @@ async function initializeGlobe() {
     .pathPointAlt(0.00038)
     .pathResolution(0.5)
     .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
+    .pathDashLength(path => path.region ? 0.08 : 1)
+    .pathDashGap(path => path.region ? 0.035 : 0)
     .pathTransitionDuration(0)
     .enablePointerInteraction(false)
     .htmlElementsData(sites)

@@ -36,7 +36,7 @@ Each row runs from lightest to darkest.
 
 ## Map states and motion
 
-- Fill land with dark green (`#3D523D`). Use translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
+- Fill land with dark green (`#3D523D`). Draw country borders in solid light sage (`#BBE7BA`) and state and province borders in dashed sage (`#93C193`). Keep both visually distinct from the thin, solid white road lines.
 - Draw roads as thin, translucent white lines. Show motorways and trunk roads at regional zoom, then brighten the lines and add major arterials at closer zoom. Load visible tiles from OpenFreeMap and place map-data credits at the bottom of the details panel. Keep roads and place labels below the orange site markers.
 - Show cities at regional zoom, towns closer in, and smaller place names at neighborhood zoom. Reveal the globe and its halo together after loading, with three hopping dots on the off-white canvas in the meantime.
 - Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name. Show an off-white ring on hover.
