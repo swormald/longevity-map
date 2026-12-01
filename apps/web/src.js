@@ -68,6 +68,11 @@ function createSiteMarker(site) {
   marker.setAttribute('aria-label', site.name);
   marker.setAttribute('aria-pressed', String(site === selectedSite));
   marker.addEventListener('click', () => selectSite(site, true));
+  marker.addEventListener('wheel', event => {
+    event.preventDefault();
+    // Marker buttons sit above the canvas, which owns the orbit controls.
+    globe.renderer().domElement.dispatchEvent(new WheelEvent('wheel', event));
+  }, { passive: false });
   markers.set(site.id, marker);
   return marker;
 }
