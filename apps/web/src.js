@@ -9,7 +9,8 @@ import { surfaceOverlayAltitude } from './surface-geometry.js';
 import './style.css';
 
 const minimumAltitude = 0.0008;
-const closeZoomAltitude = 0.02;
+const closeZoomAltitude = 0.08;
+const maximumWheelDelta = 240;
 const siteFocusAltitude = 0.008;
 
 const globeColors = {
@@ -203,18 +204,24 @@ async function initializeGlobe() {
   controls.addEventListener('start', pauseRotation);
   controls.domElement.addEventListener('wheel', event => {
     const { altitude } = globe.pointOfView();
-    if (altitude >= closeZoomAltitude || !controls.enabled || !controls.enableZoom) return;
+    if (!controls.enabled || !controls.enableZoom) return;
+
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? container.clientHeight : 1;
+    const delta = event.deltaY * unit;
+    // Route large inputs through the bounded zoom before they can overshoot the close range.
+    if (altitude >= closeZoomAltitude && Math.abs(delta) <= maximumWheelDelta && !event.ctrlKey) return;
     event.preventDefault();
     event.stopImmediatePropagation();
 
-    // Normalize wheel units and limit large trackpad or mouse deltas near the surface.
-    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? container.clientHeight : 1;
-    const delta = Math.max(-240, Math.min(240, event.deltaY * unit));
+    const boundedDelta = Math.max(-maximumWheelDelta, Math.min(maximumWheelDelta, delta));
     const clearance = altitude - surfaceOverlayAltitude;
-    const nextAltitude = surfaceOverlayAltitude + clearance * Math.exp(delta * 0.0013);
+    const desiredAltitude = surfaceOverlayAltitude + clearance * Math.exp(boundedDelta * 0.0013);
+    const maximumAltitude = controls.maxDistance / globe.getGlobeRadius() - 1;
+    const nextAltitude = Math.max(minimumAltitude, Math.min(maximumAltitude, desiredAltitude));
     pauseRotation();
+    if (Math.abs(altitude - nextAltitude) < 1e-10) return;
     clearOrbitMomentum();
-    globe.pointOfView({ altitude: Math.max(minimumAltitude, nextAltitude) });
+    globe.pointOfView({ altitude: nextAltitude });
   }, { capture: true, passive: false });
   const renderer = globe.renderer();
   renderer.setPixelRatio(Math.min(1.5, window.devicePixelRatio));
