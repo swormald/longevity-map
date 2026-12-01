@@ -12,6 +12,7 @@ const minimumAltitude = 0.0008;
 const closeZoomAltitude = 0.08;
 const maximumWheelDelta = 240;
 const siteFocusAltitude = 0.008;
+const autoRotationSpeed = -0.55;
 
 const globeColors = {
   ocean: '#F6F5F0',
@@ -188,7 +189,7 @@ async function initializeGlobe() {
       const clearance = Math.max(0, view.altitude - surfaceOverlayAltitude);
       controls.zoomSpeed = Math.min(1.7, 2.4 * clearance / (1 + view.altitude));
       controls.zoomToCursor = view.altitude >= closeZoomAltitude;
-      controls.autoRotateSpeed = 0.55 * Math.min(1, view.altitude / 0.2);
+      controls.autoRotateSpeed = autoRotationSpeed * Math.min(1, view.altitude / 0.2);
       map.toggleAttribute('data-close', view.altitude < 0.2);
       updateBoundaries(view.altitude);
       updateGlobeDiameter();
@@ -211,7 +212,7 @@ async function initializeGlobe() {
   });
   const controls = globe.controls();
   controls.minDistance = globe.getGlobeRadius() * (1 + minimumAltitude);
-  controls.autoRotateSpeed = 0.55;
+  controls.autoRotateSpeed = autoRotationSpeed;
   controls.addEventListener('start', pauseRotation);
   controls.domElement.addEventListener('wheel', event => {
     const { altitude } = globe.pointOfView();
