@@ -2,7 +2,7 @@ import Globe from 'globe.gl';
 import { feature, mesh } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
 import sites from './sites.json';
-import { createRoadOverlay } from './roads.js';
+import { createRoadOverlay, surfaceOverlayAltitude } from './roads.js';
 import './style.css';
 
 const globeColors = {
@@ -159,7 +159,7 @@ async function initializeGlobe() {
     .pathPoints('coordinates')
     .pathPointLng(point => point[0])
     .pathPointLat(point => point[1])
-    .pathPointAlt(0.00038)
+    .pathPointAlt(surfaceOverlayAltitude)
     .pathResolution(0.5)
     .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
     .pathDashLength(path => path.region ? 0.08 : 1)
@@ -167,7 +167,8 @@ async function initializeGlobe() {
     .pathTransitionDuration(0)
     .enablePointerInteraction(false)
     .htmlElementsData(sites)
-    .htmlAltitude(0.0003)
+    // Use the same globe radius as the road lines so zoom does not shift their alignment.
+    .htmlAltitude(surfaceOverlayAltitude)
     .htmlElement(datum => {
       if (!datum.placeName) return createSiteMarker(datum);
       const label = document.createElement('span');

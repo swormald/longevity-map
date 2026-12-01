@@ -5,6 +5,7 @@ import { BufferAttribute, BufferGeometry, LineBasicMaterial, LineSegments } from
 const tileJsonUrl = 'https://tiles.openfreemap.org/planet/latest';
 const maxLatitude = 85.051129;
 const roadClasses = new Set(['motorway', 'trunk', 'primary', 'secondary']);
+export const surfaceOverlayAltitude = 0.00043;
 
 function mercatorY(latitude) {
   const radians = Math.max(-maxLatitude, Math.min(maxLatitude, latitude)) * Math.PI / 180;
@@ -100,7 +101,7 @@ export function createRoadOverlay(globe, setVisible) {
     const colors = [];
     for (const { coordinates, alpha } of roads) {
       const [firstLng, firstLat] = coordinates[0];
-      let start = globe.getCoords(firstLat, firstLng, 0.00043);
+      let start = globe.getCoords(firstLat, firstLng, surfaceOverlayAltitude);
       for (let index = 1; index < coordinates.length; index++) {
         const [fromLng, fromLat] = coordinates[index - 1];
         const [lng, lat] = coordinates[index];
@@ -108,7 +109,7 @@ export function createRoadOverlay(globe, setVisible) {
         const steps = Math.max(1, Math.ceil(Math.hypot(lng - fromLng, lat - fromLat) / 0.3));
         for (let step = 1; step <= steps; step++) {
           const fraction = step / steps;
-          const end = globe.getCoords(fromLat + (lat - fromLat) * fraction, fromLng + (lng - fromLng) * fraction, 0.00043);
+          const end = globe.getCoords(fromLat + (lat - fromLat) * fraction, fromLng + (lng - fromLng) * fraction, surfaceOverlayAltitude);
           positions.push(start.x, start.y, start.z, end.x, end.y, end.z);
           colors.push(1, 1, 1, alpha, 1, 1, 1, alpha);
           start = end;
