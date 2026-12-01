@@ -85,8 +85,8 @@ h1 {
   height: 2.25rem;
   padding: 0;
   border: 0;
-  background: var(--sage);
-  color: var(--panel-ink);
+  background: var(--ink);
+  color: var(--paper);
   cursor: pointer;
   pointer-events: auto;
 }
@@ -108,7 +108,7 @@ h1 {
   border-inline: 0.1875rem solid currentColor;
 }
 
-#rotation-toggle:hover { background: #BBE7BA; }
+#rotation-toggle:hover { background: #20180E; }
 
 #map-status {
   margin: 0.5rem 3rem 0 0;
