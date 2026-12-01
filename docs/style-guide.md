@@ -4,10 +4,10 @@ Longevity Map uses modernist editorial design for an interactive atlas. Oversize
 
 ## Typography and layout
 
-- Use Archivo Variable throughout. Set the masthead in wide, bold uppercase and preserve site names’ capitalization. Balance multi-line site headings and allow unusually long words and links to wrap.
-- Set body copy at `1rem` with `1.5` line height. Use `0.875rem` for labels, map instructions, and attribution. Reserve uppercase for the masthead and field labels. Cap specification text at `36ch` and map instructions at `65ch`.
-- Use a shared horizontal gutter of `clamp(1rem, 2.4vw, 2rem)` for the masthead, map controls, map footer, and details panel. Use `0.5rem`, `1rem`, `1.5rem`, and `2rem` for recurring gaps and insets. Separate specification groups with thin rules.
-- Give the globe roughly three quarters of the desktop layout. At `720px` and below, stack the sage details panel beneath the map. The site picker remains keyboard accessible in both layouts.
+- Use Archivo Variable throughout. Preserve site names’ capitalization. Balance multi-line site headings and allow unusually long words and links to wrap.
+- Set body copy at `1rem` with `1.5` line height. Use `0.875rem` for labels, map instructions, and attribution. Reserve uppercase for field labels. Cap specification text at `36ch` and map instructions at `65ch`.
+- Use a shared horizontal gutter of `clamp(1rem, 2.4vw, 2rem)` for the map controls, map footer, and details panel. Use `0.5rem`, `1rem`, `1.5rem`, and `2rem` for recurring gaps and insets. Separate specification groups with thin rules.
+- Give the globe roughly three quarters of the desktop layout, with the details panel filling the other column from top to bottom. Place the repository link at the upper left of the map. At `720px` and below, stack the sage details panel beneath the map. The site picker remains keyboard accessible in both layouts.
 
 The spacing and reading-width rules draw on published grid and typography guidance. [IBM Carbon 2x Grid](https://www.carbondesignsystem.com/building-blocks/foundations/2x-grid/guidelines) · [USWDS Typography](https://designsystem.digital.gov/components/typography/)
 
@@ -16,11 +16,11 @@ The spacing and reading-width rules draw on published grid and typography guidan
 | Core color | Hex | Use |
 | --- | --- | --- |
 | Sage green | `#93C193` | Details panel, play/pause control, and landing-page link background |
-| Warm off-white | `#F6F5F0` | Map backdrop, ocean, masthead, and static landing-page background |
+| Warm off-white | `#F6F5F0` | Map backdrop, ocean, and static landing-page background |
 | Amber | `#C87620` | Landing-page focus ring |
-| Dark brown | `#453724` | Masthead text and translucent shadows |
+| Dark brown | `#453724` | Primary text and translucent shadows |
 
-Keep the backdrop off-white. Define the globe’s edge with its halo. Start the translucent green (`#597659`) halo at the globe’s rim and fade it to transparent over `4.5rem`. Size the halo with the globe as it zooms. Keep the masthead above both regions and let its brown shadow fall downward. Cast the details panel’s brown shadow leftward onto the map on desktop and upward across the seam on mobile.
+Keep the backdrop off-white. Define the globe’s edge with its halo. Start the translucent green (`#597659`) halo at the globe’s rim and fade it to transparent over `4.5rem`. Size the halo with the globe as it zooms. Cast the details panel’s brown shadow leftward onto the map on desktop and upward across the seam on mobile.
 
 ## Palette ramps
 

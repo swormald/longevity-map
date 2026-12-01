@@ -34,25 +34,6 @@ body {
   line-height: 1.5;
 }
 
-.topbar {
-  position: relative;
-  z-index: 2;
-  padding: clamp(var(--space-2), 2vw, var(--space-3)) var(--gutter);
-  border-bottom: 1px solid var(--rule);
-  background: var(--paper);
-  box-shadow: 0 9px 22px -8px rgb(var(--shadow-ink) / 0.48);
-}
-
-h1 {
-  margin: 0;
-  font-size: clamp(1.85rem, 5.3vw, 5.375rem);
-  font-stretch: 110%;
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  line-height: 0.98;
-  text-transform: uppercase;
-}
-
 .layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(17rem, 27.5%);
@@ -126,10 +107,9 @@ h1 {
   pointer-events: none;
 }
 
-#rotation-toggle {
+.repo-link, #rotation-toggle {
   position: absolute;
   top: 0;
-  right: 0;
   width: 2.25rem;
   height: 2.25rem;
   padding: 0;
@@ -139,6 +119,16 @@ h1 {
   cursor: pointer;
   pointer-events: auto;
 }
+
+.repo-link {
+  left: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#rotation-toggle { right: 0; }
 
 #rotation-toggle::before {
   content: '';
@@ -157,10 +147,10 @@ h1 {
   border-inline: 0.1875rem solid currentColor;
 }
 
-#rotation-toggle:hover { background: var(--sage-light); }
+.repo-link:hover, #rotation-toggle:hover { background: var(--sage-light); }
 
 #map-status {
-  margin: var(--space-1) 3rem 0 0;
+  margin: var(--space-1) 3rem 0;
   color: var(--panel-ink);
   font-size: var(--note-size);
 }
