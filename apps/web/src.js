@@ -9,13 +9,8 @@ const globeColors = {
   land: '#453724',
   countryBorder: 'rgba(188, 154, 108, 0.72)',
   regionBorder: 'rgba(188, 154, 108, 0.50)',
-  marker: '#93C193',
-  markerOutline: '#3D523D',
 };
-const markers = sites.flatMap(site => [
-  { site, isOutline: true },
-  { site, isOutline: false },
-]);
+const markers = new Map();
 
 const container = document.querySelector('#globe');
 const outline = document.querySelector('#globe-outline');
@@ -28,7 +23,7 @@ const details = {
   location: document.querySelector('#site-location'),
   focus: document.querySelector('#site-focus'),
   type: document.querySelector('#site-type'),
-  coordinates: document.querySelector('#site-coordinates'),
+  website: document.querySelector('#site-website'),
 };
 
 let globe;
@@ -47,20 +42,34 @@ function selectSite(site, moveCamera = false) {
   details.location.textContent = site.location;
   details.focus.textContent = site.focus;
   details.type.textContent = site.type;
-  details.coordinates.textContent = `${site.lat.toFixed(2)}°, ${site.lng.toFixed(2)}°`;
+  details.website.href = site.website;
+  details.website.textContent = new URL(site.website).hostname.replace(/^www\./, '');
+  details.website.setAttribute('aria-label', `Visit ${site.name} website (opens in a new tab)`);
+
+  for (const [id, marker] of markers) {
+    marker.setAttribute('aria-pressed', String(id === site.id));
+  }
 
   if (globe) {
     setRotation(false);
-    globe.pointRadius(pointRadius);
     if (moveCamera) {
-      globe.pointOfView({ lat: site.lat, lng: site.lng }, reducedMotion.matches ? 0 : 650);
+      const altitude = Math.min(globe.pointOfView().altitude, 0.055);
+      globe.pointOfView({ lat: site.lat, lng: site.lng, altitude }, reducedMotion.matches ? 0 : 650);
     }
   }
 }
 
-function pointRadius({ site, isOutline }) {
-  const radius = site === selectedSite ? 0.98 : 0.65;
-  return radius + (isOutline ? 0.28 : 0);
+function createSiteMarker(site) {
+  const marker = document.createElement('button');
+  marker.type = 'button';
+  marker.className = 'site-marker';
+  marker.tabIndex = -1;
+  marker.title = site.name;
+  marker.setAttribute('aria-label', site.name);
+  marker.setAttribute('aria-pressed', String(site === selectedSite));
+  marker.addEventListener('click', () => selectSite(site, true));
+  markers.set(site.id, marker);
+  return marker;
 }
 
 function updateGlobeOutline() {
@@ -80,8 +89,15 @@ function showStatus(message) {
   status.hidden = false;
 }
 
+const locations = new Map();
 for (const site of sites) {
-  picker.add(new Option(site.name, site.id));
+  if (!locations.has(site.location)) {
+    const group = document.createElement('optgroup');
+    group.label = site.location;
+    picker.append(group);
+    locations.set(site.location, group);
+  }
+  locations.get(site.location).append(new Option(site.name, site.id));
 }
 picker.addEventListener('change', () => {
   selectSite(sites.find(site => site.id === picker.value), true);
@@ -113,16 +129,11 @@ async function initializeGlobe() {
     .pathPointAlt(0.005)
     .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
     .pathTransitionDuration(0)
-    .pointsData(markers)
-    .pointLat(({ site }) => site.lat)
-    .pointLng(({ site }) => site.lng)
-    .pointColor(({ isOutline }) => isOutline ? globeColors.markerOutline : globeColors.marker)
-    .pointRadius(pointRadius)
-    .pointAltitude(({ isOutline }) => isOutline ? 0.004 : 0.006)
-    .pointResolution(20)
-    .pointLabel(({ site }) => site.name)
-    .pointsTransitionDuration(0)
-    .onPointClick(({ site }) => selectSite(site))
+    .enablePointerInteraction(false)
+    .htmlElementsData(sites)
+    .htmlAltitude(0.0025)
+    .htmlElement(createSiteMarker)
+    .htmlTransitionDuration(0)
     .onZoom(({ altitude }) => {
       const shouldShowRegions = altitude < 0.9;
       if (shouldShowRegions !== showingRegions) {
@@ -137,9 +148,8 @@ async function initializeGlobe() {
   ocean.specular.setScalar(0);
   ocean.emissive.set(globeColors.ocean);
   const controls = globe.controls();
-  controls.minDistance = globe.getGlobeRadius() * 1.22;
+  controls.minDistance = globe.getGlobeRadius() * 1.02;
   controls.autoRotateSpeed = 0.55;
-  globe.pointerEventsFilter((_object, data) => markers.includes(data));
   const camera = globe.camera();
   camera.near = 1;
   const defaultHalfFov = camera.fov * Math.PI / 360;
@@ -153,7 +163,7 @@ async function initializeGlobe() {
     globe.width(width).height(height);
     requestAnimationFrame(updateGlobeOutline);
   };
-  globe.pointOfView({ lat: 27, lng: -40, altitude: 1.75 });
+  globe.pointOfView({ lat: 27, lng: -77, altitude: 1.75 });
   new ResizeObserver(resize).observe(container);
   setRotation(!reducedMotion.matches);
   rotationToggle.hidden = false;

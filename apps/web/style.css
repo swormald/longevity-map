@@ -52,11 +52,35 @@ h1 {
 .map-stage { position: relative; overflow: hidden; min-height: 0; contain: size; }
 #globe { position: absolute; inset: 0; }
 #globe canvas { display: block; }
-#globe .float-tooltip-kap {
-  color: var(--paper);
-  background: var(--ink);
-  font-family: inherit;
-  font-size: 0.875rem;
+.site-marker {
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.site-marker::before {
+  content: '';
+  box-sizing: border-box;
+  width: 0.625rem;
+  height: 0.625rem;
+  border: 2px solid #3D523D;
+  border-radius: 50%;
+  background: var(--sage);
+}
+
+.site-marker[aria-pressed='true'] {
+  z-index: 1 !important;
+}
+
+.site-marker[aria-pressed='true']::before {
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 #globe-outline {
@@ -135,10 +159,11 @@ aside {
 
 h2 {
   margin: 0;
-  font-size: clamp(1.85rem, 3.25vw, 2.95rem);
+  font-size: clamp(1.6rem, 2.65vw, 2.6rem);
   font-weight: 720;
   letter-spacing: -0.035em;
   line-height: 1.02;
+  overflow-wrap: anywhere;
 }
 
 #site-location { margin: 0.75rem 0 0; }
@@ -158,7 +183,7 @@ dt, label {
 }
 
 dd { margin: 0.2rem 0 0; }
-#site-coordinates { font-variant-numeric: tabular-nums; }
+#site-website { overflow-wrap: anywhere; }
 label { display: block; }
 
 select {
