@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  --ink: #453724;
+  --paper: #F6F5F0;
+  --muted: #65635B;
+  --border: #D1CEBF;
+  --map-text: #D1CEBF;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.topbar {
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1rem, 3vw, 2.5rem);
+  border-bottom: 1px solid var(--border);
+}
+
+h1 { font-size: 1.125rem; margin: 0; }
+.topbar span { color: var(--muted); font-size: 0.875rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 25rem);
+  min-height: calc(100svh - 4rem);
+}
+
+.map {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 27rem;
+  background: radial-gradient(ellipse at center, #212E21, #080E08 75%);
+}
+
+#globe { position: relative; overflow: hidden; min-height: 0; contain: size; }
+#globe canvas { display: block; }
+#globe .float-tooltip-kap { color: var(--paper); background: var(--ink); }
+
+#map-status {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  margin: 0;
+  color: var(--map-text);
+  pointer-events: none;
+}
+
+.map-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.75rem 1.25rem;
+  color: var(--map-text);
+  font-size: 0.875rem;
+}
+
+a { color: inherit; text-underline-offset: 0.2em; }
+
+aside {
+  padding: clamp(1rem, 3vw, 2rem);
+  border-left: 1px solid var(--border);
+  background: #F6ECDE;
+}
+
+label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+
+select {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem;
+  border: 1px solid #88867C;
+  border-radius: 0.375rem;
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+}
+
+:focus-visible { outline: 2px solid #9B5A16; outline-offset: 3px; }
+.map-footer a:focus-visible { outline-color: #FA9631; }
+h2 { margin: 2rem 0 0.375rem; font-size: 1.4rem; }
+#site-location { margin: 0; color: var(--muted); }
+dl { display: grid; gap: 0.75rem; margin: 1.5rem 0 0; }
+dl div {
+  padding: 0.875rem;
+  border: 1px solid var(--border);
+  border-radius: 0.375rem;
+  background: var(--paper);
+}
+dt { color: var(--muted); font-size: 0.875rem; }
+dd { margin: 0.25rem 0 0; }
+
+@media (max-width: 720px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .map { height: 57svh; min-height: 20rem; }
+  aside { border-left: 0; border-top: 1px solid var(--border); }
+}

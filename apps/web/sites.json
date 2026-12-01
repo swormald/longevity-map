@@ -1,0 +1,29 @@
+[
+  {
+    "id": "boston",
+    "name": "Boston Research Site",
+    "location": "Boston, United States",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "focus": "Biomarkers of aging",
+    "type": "Laboratory"
+  },
+  {
+    "id": "london",
+    "name": "London Research Site",
+    "location": "London, United Kingdom",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "focus": "Longitudinal cohort studies",
+    "type": "Population research"
+  },
+  {
+    "id": "singapore",
+    "name": "Singapore Research Site",
+    "location": "Singapore",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "focus": "Healthy aging interventions",
+    "type": "Clinical research"
+  }
+]

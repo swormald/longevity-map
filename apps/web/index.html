@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An interactive globe prototype for exploring longevity research sites.">
+  <title>Longevity Map</title>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Longevity Map</h1>
+    <span>Demo sites</span>
+  </header>
+  <main class="layout">
+    <section class="map" aria-label="Interactive world globe">
+      <div id="globe"></div>
+      <p id="map-status" role="status" hidden></p>
+      <footer class="map-footer">
+        <span>Drag to rotate · Scroll or pinch to zoom</span>
+        <a href="https://www.naturalearthdata.com/">Natural Earth</a>
+      </footer>
+    </section>
+    <aside aria-label="Research sites">
+      <label for="site-picker">Research site</label>
+      <select id="site-picker"></select>
+      <section id="site-details" aria-live="polite">
+        <h2 id="site-name"></h2>
+        <p id="site-location"></p>
+        <dl>
+          <div><dt>Research focus</dt><dd id="site-focus"></dd></div>
+          <div><dt>Site type</dt><dd id="site-type"></dd></div>
+          <div><dt>Coordinates</dt><dd id="site-coordinates"></dd></div>
+        </dl>
+      </section>
+    </aside>
+  </main>
+  <script type="module" src="/src.js"></script>
+</body>
+</html>
