@@ -2,7 +2,10 @@ import Globe from 'globe.gl';
 import { feature, mesh } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
 import sites from './sites.json';
-import { createRoadOverlay, surfaceOverlayAltitude } from './roads.js';
+import { createBoundaryLayers } from './boundaries.js';
+import { addLandLayer } from './land.js';
+import { createRoadOverlay } from './roads.js';
+import { surfaceOverlayAltitude } from './surface-geometry.js';
 import './style.css';
 
 const minimumAltitude = 0.0008;
@@ -12,8 +15,6 @@ const siteFocusAltitude = 0.008;
 const globeColors = {
   ocean: '#F6F5F0',
   land: '#3D523D',
-  countryBorder: 'rgba(187, 231, 186, 0.96)',
-  regionBorder: 'rgba(147, 193, 147, 0.90)',
 };
 const markers = new Map();
 
@@ -108,6 +109,12 @@ function updateGlobeDiameter() {
 
   // The sphere's outline is the cone of rays tangent to its surface.
   const distanceToRim = Math.sqrt(camera.position.lengthSq() - radius ** 2);
+  // Cull geometry beyond the horizon rather than submitting the back of the globe.
+  const far = distanceToRim + radius * 0.05;
+  if (Math.abs(camera.far - far) > 0.25) {
+    camera.far = far;
+    camera.updateProjectionMatrix();
+  }
   const diameter = globe.height() * radius / (distanceToRim * Math.tan(camera.getEffectiveFOV() * Math.PI / 360));
   stage.style.setProperty('--globe-diameter', `${diameter.toFixed(2)}px`);
 }
@@ -141,12 +148,8 @@ selectSite(sites[0]);
 async function initializeGlobe() {
   const land = feature(world, world.objects.land).features;
   const countryLines = mesh(world, world.objects.countries, (left, right) => left !== right).coordinates;
-  const countryPaths = countryLines.map(coordinates => ({ coordinates, region: false }));
-  let regionPaths = [];
-  let showingRegions = false;
   const map = stage.closest('.map');
   const roadAttribution = document.querySelector('#road-attribution');
-  const renderPaths = () => globe.pathsData(showingRegions ? countryPaths.concat(regionPaths) : countryPaths);
 
   globe = new Globe(container, {
     animateIn: false,
@@ -154,21 +157,6 @@ async function initializeGlobe() {
   })
     .backgroundColor('rgba(0,0,0,0)')
     .showAtmosphere(false)
-    .polygonsData(land)
-    .polygonCapColor(() => globeColors.land)
-    .polygonSideColor(() => globeColors.land)
-    .polygonAltitude(0.0003)
-    .polygonCapCurvatureResolution(0.5)
-    .pathsData(countryPaths)
-    .pathPoints('coordinates')
-    .pathPointLng(point => point[0])
-    .pathPointLat(point => point[1])
-    .pathPointAlt(surfaceOverlayAltitude)
-    .pathResolution(0.5)
-    .pathColor(path => path.region ? globeColors.regionBorder : globeColors.countryBorder)
-    .pathDashLength(path => path.region ? 0.08 : 1)
-    .pathDashGap(path => path.region ? 0.035 : 0)
-    .pathTransitionDuration(0)
     .enablePointerInteraction(false)
     .htmlElementsData(sites)
     // Use the same globe radius as the road lines so zoom does not shift their alignment.
@@ -190,15 +178,13 @@ async function initializeGlobe() {
       controls.zoomToCursor = view.altitude >= closeZoomAltitude;
       controls.autoRotateSpeed = 0.55 * Math.min(1, view.altitude / 0.2);
       map.toggleAttribute('data-close', view.altitude < 0.2);
-      const shouldShowRegions = view.altitude < 0.9;
-      if (shouldShowRegions !== showingRegions) {
-        showingRegions = shouldShowRegions;
-        renderPaths();
-      }
+      updateBoundaries(view.altitude);
       updateGlobeDiameter();
       updateRoads(view, globe.camera());
     });
 
+  addLandLayer(globe, land, globeColors.land);
+  const updateBoundaries = createBoundaryLayers(globe, countryLines, showStatus);
   const updateRoads = createRoadOverlay(globe, (visible, places) => {
     roadAttribution.hidden = !visible;
     globe.htmlElementsData(sites.concat(places));
@@ -230,6 +216,8 @@ async function initializeGlobe() {
     clearOrbitMomentum();
     globe.pointOfView({ altitude: Math.max(minimumAltitude, nextAltitude) });
   }, { capture: true, passive: false });
+  const renderer = globe.renderer();
+  renderer.setPixelRatio(Math.min(1.5, window.devicePixelRatio));
   const camera = globe.camera();
   camera.near = 0.025;
   const defaultHalfFov = camera.fov * Math.PI / 360;
@@ -253,17 +241,6 @@ async function initializeGlobe() {
     setRotation(!reducedMotion.matches);
     rotationToggle.hidden = false;
   }));
-
-  try {
-    const response = await fetch(`${import.meta.env.BASE_URL}data/regions.json`);
-    if (!response.ok) throw new Error(`Boundary request returned ${response.status}`);
-    const lines = await response.json();
-    regionPaths = lines.map(coordinates => ({ coordinates, region: true }));
-    if (showingRegions) renderPaths();
-  } catch (error) {
-    console.error(error);
-    showStatus('State and province outlines are unavailable.');
-  }
 }
 
 initializeGlobe().catch(error => {
