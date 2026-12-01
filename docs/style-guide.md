@@ -37,6 +37,7 @@ Each row runs from lightest to darkest.
 ## Map states and motion
 
 - Fill land with dark green (`#3D523D`). Use translucent sage for country and regional borders. Use lighter regional strokes at closer zoom.
+- Draw roads as thin, translucent white lines. Show motorways and trunk roads at regional zoom, then brighten the lines and add major arterials at closer zoom. Load visible tiles from OpenFreeMap and show the road data credits alongside the map attribution.
 - Fill site dots with orange (`#FA9631`) and use a dark amber edge (`#6D3E0C`). Use a larger dot for the selected site and repeat it beside the site name. Show an off-white ring on hover.
 - Set headings and specifications in `#212E21` on sage and map instructions in `#65635B` on off-white. Keep links underlined. Show keyboard focus with a dark amber outline and an off-white gap so it reads on both surfaces.
 - Rotate slowly by default when reduced motion is off. Use unboxed dark green symbols for the repository link and play/pause control at opposite top corners of the map. Selecting a site or enabling reduced motion pauses rotation. The site picker moves the globe in 650 ms, or instantly when reduced motion is preferred. [W3C Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide)

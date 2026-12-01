@@ -148,6 +148,13 @@ body {
 
 .repo-link:hover, #rotation-toggle:hover { color: var(--rule); }
 
+.map[data-close] :is(.repo-link, #rotation-toggle) {
+  color: #BBE7BA;
+  filter: drop-shadow(0 0 1px #212E21);
+}
+
+.map[data-close] :is(.repo-link, #rotation-toggle):hover { color: var(--paper); }
+
 #map-status {
   margin: var(--space-1) 3rem 0;
   color: var(--panel-ink);
