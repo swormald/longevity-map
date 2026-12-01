@@ -258,7 +258,38 @@ dt {
 }
 
 dd { margin: 0.2rem 0 0; max-inline-size: 36ch; }
-#site-website { overflow-wrap: anywhere; }
+#site-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.website-preview {
+  display: grid;
+  flex-shrink: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.25rem var(--space-1);
+  margin-top: auto;
+  margin-bottom: var(--space-2);
+  padding: var(--space-1);
+  border: 1px solid var(--rule);
+  text-decoration: none;
+}
+
+.website-preview-label {
+  font-size: var(--note-size);
+  grid-column: 1 / -1;
+}
+
+#site-website-domain {
+  overflow-wrap: anywhere;
+  font-weight: 650;
+}
+
+.website-preview:hover #site-website-domain,
+.website-preview:focus-visible #site-website-domain { text-decoration: underline; }
+
+.website-preview-arrow { align-self: center; }
 .site-heading {
   position: relative;
   display: grid;

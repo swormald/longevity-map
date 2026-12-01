@@ -37,6 +37,7 @@ const details = {
   focus: document.querySelector('#site-focus'),
   type: document.querySelector('#site-type'),
   website: document.querySelector('#site-website'),
+  websiteDomain: document.querySelector('#site-website-domain'),
 };
 
 let globe;
@@ -75,7 +76,7 @@ function selectSite(site, moveCamera = false) {
   details.focus.textContent = site.focus;
   details.type.textContent = site.type;
   details.website.href = site.website;
-  details.website.textContent = new URL(site.website).hostname.replace(/^www\./, '');
+  details.websiteDomain.textContent = new URL(site.website).hostname.replace(/^www\./, '');
   details.website.setAttribute('aria-label', `Visit ${site.name} website (opens in a new tab)`);
   if (moveCamera) setPanelExpanded(true);
 
