@@ -6,9 +6,9 @@ import './style.css';
 
 const globeColors = {
   ocean: '#F6F5F0',
-  land: '#FCCEA9',
-  countryBorder: 'rgba(155, 90, 22, 0.48)',
-  regionBorder: 'rgba(155, 90, 22, 0.32)',
+  land: '#453724',
+  countryBorder: 'rgba(188, 154, 108, 0.72)',
+  regionBorder: 'rgba(188, 154, 108, 0.50)',
   marker: '#93C193',
   markerOutline: '#3D523D',
 };
