@@ -9,11 +9,17 @@
 <body>
   <header class="topbar">
     <h1>Longevity Map</h1>
-    <span>Demo sites</span>
   </header>
   <main class="layout">
     <section class="map" aria-label="Interactive world globe">
-      <div id="globe"></div>
+      <div class="map-stage">
+        <div id="globe"></div>
+        <div id="globe-outline" aria-hidden="true" hidden></div>
+        <div id="site-connector" aria-hidden="true" hidden>
+          <span class="connector-start"></span>
+          <span class="connector-end"></span>
+        </div>
+      </div>
       <p id="map-status" role="status" hidden></p>
       <footer class="map-footer">
         <span>Drag to rotate · Scroll or pinch to zoom</span>
@@ -21,8 +27,6 @@
       </footer>
     </section>
     <aside aria-label="Research sites">
-      <label for="site-picker">Research site</label>
-      <select id="site-picker"></select>
       <section id="site-details" aria-live="polite">
         <h2 id="site-name"></h2>
         <p id="site-location"></p>
@@ -32,6 +36,8 @@
           <div><dt>Coordinates</dt><dd id="site-coordinates"></dd></div>
         </dl>
       </section>
+      <label for="site-picker">Demo sites</label>
+      <select id="site-picker"></select>
     </aside>
   </main>
   <script type="module" src="/src.js"></script>

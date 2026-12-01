@@ -5,16 +5,18 @@ import sites from './sites.json';
 import './style.css';
 
 const globeColors = {
-  ocean: '#212E21',
-  land: '#3D523D',
-  atmosphere: '#597659',
-  countryBorder: '#749974',
-  regionBorder: '#597659',
-  marker: '#93C193',
-  selectedMarker: '#FA9631',
+  ocean: '#F6F5F0',
+  land: 'rgba(147, 193, 147, 0.24)',
+  countryBorder: 'rgba(116, 153, 116, 0.60)',
+  regionBorder: 'rgba(116, 153, 116, 0.40)',
+  marker: '#597659',
+  selectedMarker: '#C87620',
 };
+const markerAltitude = 0.006;
 
 const container = document.querySelector('#globe');
+const outline = document.querySelector('#globe-outline');
+const connector = document.querySelector('#site-connector');
 const status = document.querySelector('#map-status');
 const picker = document.querySelector('#site-picker');
 const details = {
@@ -44,6 +46,7 @@ function selectSite(site, moveCamera = false) {
       const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650;
       globe.pointOfView({ lat: site.lat, lng: site.lng }, duration);
     }
+    updateMapOverlay();
   }
 }
 
@@ -52,7 +55,34 @@ function pointColor(site) {
 }
 
 function pointRadius(site) {
-  return site.id === selectedSite.id ? 0.72 : 0.48;
+  return site.id === selectedSite.id ? 0.98 : 0.65;
+}
+
+function updateMapOverlay() {
+  if (!globe) return;
+  const width = globe.width();
+  const height = globe.height();
+  const camera = globe.camera();
+  camera.updateMatrixWorld();
+  const position = camera.position;
+  const radius = globe.getGlobeRadius();
+
+  // The sphere's outline is the cone of rays tangent to its surface.
+  const distanceToRim = Math.sqrt(position.lengthSq() - radius ** 2);
+  const diameter = height * radius / (distanceToRim * Math.tan(camera.getEffectiveFOV() * Math.PI / 360));
+  outline.style.setProperty('--globe-diameter', `${diameter}px`);
+  outline.hidden = false;
+
+  const { lat, lng } = selectedSite;
+  const point = globe.getCoords(lat, lng);
+  const facesCamera = position.x * point.x + position.y * point.y + position.z * point.z > radius ** 2;
+  const { x, y } = globe.getScreenCoords(lat, lng, markerAltitude);
+  connector.hidden = !facesCamera || x < 0 || x >= width - 24 || y < 0 || y >= height;
+
+  if (!connector.hidden) {
+    connector.style.setProperty('--site-x', `${x}px`);
+    connector.style.setProperty('--site-y', `${y}px`);
+  }
 }
 
 function showStatus(message) {
@@ -77,8 +107,7 @@ async function initializeGlobe() {
 
   globe = new Globe(container, { animateIn: false })
     .backgroundColor('rgba(0,0,0,0)')
-    .atmosphereColor(globeColors.atmosphere)
-    .atmosphereAltitude(0.12)
+    .showAtmosphere(false)
     .polygonsData(land)
     .polygonCapColor(() => globeColors.land)
     .polygonSideColor(() => globeColors.land)
@@ -94,7 +123,7 @@ async function initializeGlobe() {
     .pointsData(sites)
     .pointColor(pointColor)
     .pointRadius(pointRadius)
-    .pointAltitude(0.006)
+    .pointAltitude(markerAltitude)
     .pointResolution(20)
     .pointLabel('name')
     .pointsTransitionDuration(0)
@@ -105,15 +134,29 @@ async function initializeGlobe() {
         showingRegions = shouldShowRegions;
         globe.pathsData(showingRegions ? countryPaths.concat(regionPaths) : countryPaths);
       }
+      updateMapOverlay();
     });
 
-  globe.globeMaterial().color.set(globeColors.ocean);
+  const ocean = globe.globeMaterial();
+  ocean.color.setScalar(0);
+  ocean.specular.setScalar(0);
+  ocean.emissive.set(globeColors.ocean);
   globe.controls().minDistance = globe.getGlobeRadius() * 1.22;
   globe.pointerEventsFilter((_object, data) => sites.includes(data));
-  const resize = () => globe.width(container.clientWidth).height(container.clientHeight);
-  resize();
+  const camera = globe.camera();
+  const defaultHalfFov = camera.fov * Math.PI / 360;
+  const resize = () => {
+    const width = container.clientWidth;
+    const height = container.clientHeight;
+    if (!width || !height) return;
+    camera.aspect = width / height;
+    camera.fov = Math.atan(Math.tan(defaultHalfFov) * Math.max(1, height / width)) * 360 / Math.PI;
+    camera.updateProjectionMatrix();
+    globe.width(width).height(height);
+    requestAnimationFrame(updateMapOverlay);
+  };
+  globe.pointOfView({ lat: 27, lng: -40, altitude: 1.75 });
   new ResizeObserver(resize).observe(container);
-  globe.pointOfView({ lat: 27, lng: -40, altitude: 2.15 });
 
   try {
     const response = await fetch(`${import.meta.env.BASE_URL}data/regions.json`);
@@ -129,6 +172,8 @@ async function initializeGlobe() {
 
 initializeGlobe().catch(error => {
   globe = undefined;
+  outline.hidden = true;
+  connector.hidden = true;
   console.error(error);
   showStatus('The globe could not load. You can still explore sites in the details panel.');
 });

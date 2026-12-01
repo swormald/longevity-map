@@ -1,13 +1,21 @@
-# Longevity Map color style guide
+# Longevity Map style guide
 
-Use warm off-white for the site’s surfaces, dark brown for primary text, sage green for everyday controls and markers, and amber for emphasis and selection.
+Longevity Map uses modernist editorial design for an interactive atlas. Oversized type, thin rules, simple geometry, and open space give the globe and the selected site clear roles. IKONY’s documentary pairs a near-monochrome field with deliberate accents and bold type. Longevity Map applies that approach with warm off-white, sage, amber, and dark brown. [IKONY chapter one](https://www.ikony.tv/#/chapter1) · [Slowrat design case study](https://slowrat.com/work/ikony)
+
+## Typography and layout
+
+- Use Archivo Variable for the interface. Set the page title in wide, bold uppercase with tight tracking. Preserve each site name’s capitalization and reserve smaller uppercase text for specification labels and the site picker label.
+- Give the globe roughly three quarters of the desktop layout. Use one flat sage panel for the site name and plain specification rows. Separate groups with thin rules and use open space around the globe.
+- On narrow screens, stack the details beneath the map. Keep the globe within the shorter side of its viewport and keep the site picker accessible by keyboard.
+
+## Core colors
 
 | Core color | Hex | Use |
 | --- | --- | --- |
-| Sage green | `#93C193` | Default site markers and the landing-page link background |
-| Warm off-white | `#F6F5F0` | Page and detail-card surfaces, plus text on dark backgrounds |
-| Amber | `#C87620` | Landing-page focus ring. Use `#FA9631` for the selected marker and focus rings over the dark map, and `#9B5A16` for focus rings in the details panel. |
-| Dark brown | `#453724` | Headings and primary text on light surfaces |
+| Sage green | `#93C193` | Details panel, globe outline, and landing-page link background |
+| Warm off-white | `#F6F5F0` | Globe canvas, ocean, masthead, and static landing-page background |
+| Amber | `#C87620` | Selected marker, its dashed connector, and the landing-page focus ring |
+| Dark brown | `#453724` | Main title and text on light surfaces |
 
 ## Palette ramps
 
@@ -21,8 +29,9 @@ Each row runs from lightest to darkest.
 | Brown | `#F6ECDE` | `#E3C090` | `#BC9A6C` | `#967A55` | `#6E593C` | `#453724` | `#20180E` |
 | Cool neutral | `#EDEFF0` | `#C2C9CC` | `#9BA3A8` | `#7B8285` | `#595F61` | `#383B3D` | `#191B1C` |
 
-## Globe and details panel
+## Map states and motion
 
-- Use `#212E21` for the ocean and `#3D523D` for land. Draw country outlines in `#749974` and state and province outlines in `#597659` so the closer-zoom boundaries stay subdued.
-- Use sage for default site dots. Give the selected marker both the brighter amber and a larger size, and show the selection in the site picker and details panel.
-- Use `#F6ECDE` for the details panel, `#F6F5F0` for detail cards, and `#65635B` for secondary text on light surfaces. Use `#D1CEBF` for map instructions against the dark backdrop.
+- Keep the land fill translucent sage. Draw country and regional borders in translucent `#749974`, with lighter regional lines at closer zoom.
+- Use `#597659` for unselected dots. Give the selected dot a larger size and connect it to the details panel with a dashed amber line while it’s in view on desktop.
+- Set headings and plain specification rows in `#212E21` on the sage panel. Use `#65635B` for map instructions and `#6D3E0C` for keyboard focus on the globe page.
+- Let the user drive movement. The site picker rotates the globe toward the selected site in 650 ms and moves instantly when reduced motion is preferred.
