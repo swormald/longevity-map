@@ -1,11 +1,12 @@
 import Globe from 'globe.gl';
 import { feature, mesh } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
-import sites from './sites.json';
-import { createBoundaryLayers } from './boundaries.js';
-import { addLandLayer } from './land.js';
-import { createRoadOverlay } from './roads.js';
-import { surfaceOverlayAltitude } from './surface-geometry.js';
+import sites from '../../../data/sites.json';
+import { createBoundaryLayers } from './globe/boundaries.js';
+import { addLandLayer } from './globe/land.js';
+import { createRoadOverlay } from './globe/roads.js';
+import { surfaceOverlayAltitude } from './globe/surface-geometry.js';
+import { createSitePanel } from './site-panel/index.js';
 import './style.css';
 
 const minimumAltitude = 0.0008;
@@ -26,19 +27,7 @@ const loader = stage.querySelector('.map-loader');
 const rotationToggle = document.querySelector('#rotation-toggle');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const status = document.querySelector('#map-status');
-const picker = document.querySelector('#site-picker');
-const panel = document.querySelector('.site-panel');
-const panelToggle = document.querySelector('.panel-toggle');
-const details = {
-  name: document.querySelector('#site-name'),
-  location: document.querySelector('#site-location'),
-  addressRow: document.querySelector('#site-address-row'),
-  address: document.querySelector('#site-address'),
-  focus: document.querySelector('#site-focus'),
-  type: document.querySelector('#site-type'),
-  website: document.querySelector('#site-website'),
-  websiteDomain: document.querySelector('#site-website-domain'),
-};
+const showSite = createSitePanel(sites, site => selectSite(site, true));
 
 let globe;
 let selectedSite;
@@ -68,17 +57,7 @@ function clearOrbitMomentum() {
 function selectSite(site, moveCamera = false) {
   const sameSite = selectedSite === site;
   selectedSite = site;
-  picker.value = site.id;
-  details.name.textContent = site.name;
-  details.location.textContent = site.location;
-  details.address.textContent = site.address ?? '';
-  details.addressRow.hidden = !site.address;
-  details.focus.textContent = site.focus;
-  details.type.textContent = site.type;
-  details.website.href = site.website;
-  details.websiteDomain.textContent = new URL(site.website).hostname.replace(/^www\./, '');
-  details.website.setAttribute('aria-label', `Visit ${site.name} website (opens in a new tab)`);
-  if (moveCamera) setPanelExpanded(true);
+  showSite(site, moveCamera);
 
   for (const [id, marker] of markers) {
     marker.setAttribute('aria-pressed', String(id === site.id));
@@ -134,30 +113,6 @@ function showStatus(message) {
   status.hidden = false;
 }
 
-const locations = new Map();
-const sortedSites = [...sites].sort((left, right) =>
-  left.location.localeCompare(right.location) || left.name.localeCompare(right.name)
-);
-for (const site of sortedSites) {
-  if (!locations.has(site.location)) {
-    const group = document.createElement('optgroup');
-    group.label = site.location;
-    picker.append(group);
-    locations.set(site.location, group);
-  }
-  locations.get(site.location).append(new Option(site.name, site.id));
-}
-picker.addEventListener('change', () => {
-  selectSite(sites.find(site => site.id === picker.value), true);
-});
-
-function setPanelExpanded(expanded) {
-  panel.toggleAttribute('data-expanded', expanded);
-  panelToggle.setAttribute('aria-expanded', String(expanded));
-  panelToggle.setAttribute('aria-label', expanded ? 'Hide site details' : 'Show site details');
-}
-
-panelToggle.addEventListener('click', () => setPanelExpanded(!panel.hasAttribute('data-expanded')));
 rotationToggle.addEventListener('click', () => {
   setRotation(!globe.controls().autoRotate);
 });

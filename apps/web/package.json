@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "validate:data": "node scripts/validate-sites.js",
+    "prebuild": "npm run validate:data"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.0",
@@ -18,6 +20,7 @@
     "world-atlas": "^2.0.2"
   },
   "devDependencies": {
+    "ajv": "^8.20.0",
     "vite": "^6.4.6"
   }
 }
