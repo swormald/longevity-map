@@ -607,7 +607,7 @@
     "lng": -118.4459,
     "type": "Research center",
     "focus": "Brain health, memory and healthy aging research.",
-    "website": "https://www.uclahealth.org/programs/longevity"
+    "website": "https://www.semel.ucla.edu/initiatives/ucla-longevity-center/"
   },
   {
     "id": "washington-halo",
@@ -1007,14 +1007,14 @@
     "website": "https://www.liverpool.ac.uk/sociology-social-policy-and-criminology/research/research-clusters/centre-ageing-life-course/about/"
   },
   {
-    "id": "edinburgh-cognitive-ageing",
-    "name": "University of Edinburgh Centre for Cognitive Ageing and Cognitive Epidemiology",
+    "id": "edinburgh-lothian-birth-cohorts",
+    "name": "University of Edinburgh Lothian Birth Cohorts",
     "location": "Edinburgh, United Kingdom",
     "lat": 55.9442,
     "lng": -3.1872,
-    "type": "Research center",
-    "focus": "Cognitive change, brain health and determinants of cognitive aging.",
-    "website": "https://cahss.ed.ac.uk/research-ke/research-structure/research-centres/centre-for-cognitive-ageing-and-cognitive-epidemio"
+    "type": "Research program",
+    "focus": "Longitudinal studies of the causes of cognitive and brain aging.",
+    "website": "https://lothian-birth-cohorts.ed.ac.uk/"
   },
   {
     "id": "toulouse-healthage",
